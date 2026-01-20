@@ -42,19 +42,17 @@ export async function getQuizProgress() {
 
     const { data, error } = await supabase
         .from('quiz_results')
-        .select('subject_id, chapter_id, score, total_score')
+        .select('subject_id, chapter_id')
         .eq('user_id', user.id);
 
     if (error || !data) return {};
 
     // Organize by subject
-    // Record<subjectId, { completed: number, totalScore: number }>
-    // This is a naive implementation; you might want robust aggregation via SQL or here.
-    const progress: Record<string, { completedChapters: Set<string>, totalScore: number }> = {};
+    const progress: Record<string, { completedChapters: Set<string> }> = {};
 
     data.forEach(row => {
         if (!progress[row.subject_id]) {
-            progress[row.subject_id] = { completedChapters: new Set(), totalScore: 0 };
+            progress[row.subject_id] = { completedChapters: new Set() };
         }
         progress[row.subject_id].completedChapters.add(row.chapter_id);
     });
