@@ -1,11 +1,29 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
+
+let audioContext: AudioContext | null = null;
+
+const getAudioContext = (): AudioContext | null => {
+    if (typeof window !== 'undefined') {
+        if (!audioContext || audioContext.state === 'closed') {
+            try {
+                const AudioContext = window.AudioContext || (window as any).webkitAudioContext;
+                if (AudioContext) {
+                    audioContext = new AudioContext();
+                }
+            } catch (e) {
+                console.error("Failed to create AudioContext", e);
+                audioContext = null;
+            }
+        }
+    }
+    return audioContext;
+};
+
 export const playCorrectSound = () => {
     try {
-        // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        const AudioContext = window.AudioContext || (window as any).webkitAudioContext;
-        if (!AudioContext) return;
+        const ctx = getAudioContext();
+        if (!ctx) return;
 
-        const ctx = new AudioContext();
         const osc = ctx.createOscillator();
         const gain = ctx.createGain();
 
@@ -28,11 +46,9 @@ export const playCorrectSound = () => {
 
 export const playWrongSound = () => {
     try {
-        // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        const AudioContext = window.AudioContext || (window as any).webkitAudioContext;
-        if (!AudioContext) return;
+        const ctx = getAudioContext();
+        if (!ctx) return;
 
-        const ctx = new AudioContext();
         const osc = ctx.createOscillator();
         const gain = ctx.createGain();
 
