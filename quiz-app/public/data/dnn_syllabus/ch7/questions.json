@@ -30,11 +30,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Encoder and Decoder."
+                "text": "Input and Output."
             },
             {
                 "id": "b",
-                "text": "Generator and Discriminator."
+                "text": "Encoder and Decoder."
             },
             {
                 "id": "c",
@@ -42,10 +42,10 @@
             },
             {
                 "id": "d",
-                "text": "Input and Output."
+                "text": "Generator and Discriminator."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Creator and Judge.",
         "explanation": "The Generator creates fakes, the Discriminator tries to spot them."
     },
@@ -55,7 +55,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "To classify images."
+                "text": "To compress data."
             },
             {
                 "id": "b",
@@ -63,11 +63,11 @@
             },
             {
                 "id": "c",
-                "text": "To destroy data."
+                "text": "To classify images."
             },
             {
                 "id": "d",
-                "text": "To compress data."
+                "text": "To destroy data."
             }
         ],
         "correctOptionId": "b",
@@ -80,22 +80,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "A self-driving car."
-            },
-            {
-                "id": "b",
                 "text": "A neural network trained to reconstruct its input (Identity learning)."
             },
             {
+                "id": "b",
+                "text": "A classifier."
+            },
+            {
                 "id": "c",
-                "text": "A password generator."
+                "text": "A self-driving car."
             },
             {
                 "id": "d",
-                "text": "A classifier."
+                "text": "A password generator."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Input = Output.",
         "explanation": "Autoencoders learn compressed representations by reconstructing the input."
     },
@@ -109,15 +109,15 @@
             },
             {
                 "id": "b",
-                "text": "The handle."
-            },
-            {
-                "id": "c",
                 "text": "The filter."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "The key."
+            },
+            {
+                "id": "d",
+                "text": "The handle."
             }
         ],
         "correctOptionId": "a",
@@ -130,7 +130,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Standard AE."
+                "text": "Video AEs."
             },
             {
                 "id": "b",
@@ -138,11 +138,11 @@
             },
             {
                 "id": "c",
-                "text": "Variable AEs."
+                "text": "Standard AE."
             },
             {
                 "id": "d",
-                "text": "Video AEs."
+                "text": "Variable AEs."
             }
         ],
         "correctOptionId": "b",
@@ -155,22 +155,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Generator learns perfectly."
-            },
-            {
-                "id": "b",
                 "text": "Generator stops learning (vanishing gradient for generator)."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Both win."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Nothing."
+            },
+            {
+                "id": "d",
+                "text": "Generator learns perfectly."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "No signal.",
         "explanation": "If the discriminator is too good, it rejects everything with 100% confidence, leaving no gradient signal for the generator."
     },
@@ -180,7 +180,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Supervised learning."
+                "text": "Reinforcement learning."
             },
             {
                 "id": "b",
@@ -188,11 +188,11 @@
             },
             {
                 "id": "c",
-                "text": "Reinforcement learning."
+                "text": "Web scraping."
             },
             {
                 "id": "d",
-                "text": "Web scraping."
+                "text": "Supervised learning."
             }
         ],
         "correctOptionId": "b",
@@ -205,11 +205,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "System crash."
+                "text": "Data corruption."
             },
             {
                 "id": "b",
-                "text": "Generator produces only a limited variety of samples (e.g., only one digit)."
+                "text": "System crash."
             },
             {
                 "id": "c",
@@ -217,10 +217,10 @@
             },
             {
                 "id": "d",
-                "text": "Data corruption."
+                "text": "Generator produces only a limited variety of samples (e.g., only one digit)."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Same output.",
         "explanation": "The generator finds one output that fools the discriminator and keeps producing meaning it lacks diversity."
     },
@@ -230,22 +230,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Using clean input."
+                "text": "Deleting data."
             },
             {
                 "id": "b",
-                "text": "Adding noise to input and asking network to recover original clean input."
+                "text": "Using clean input."
             },
             {
                 "id": "c",
-                "text": "Deleting data."
+                "text": "Adding noise to input and asking network to recover original clean input."
             },
             {
                 "id": "d",
                 "text": "Using audio."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Remove noise.",
         "explanation": "This forces the AE to learn robust features."
     },
@@ -255,22 +255,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Starting point."
+                "text": "Generator wins."
             },
             {
                 "id": "b",
-                "text": "Ideally, Generator produces perfect fakes and Discriminator guesses 50/50."
-            },
-            {
-                "id": "c",
                 "text": "Discriminator wins."
             },
             {
+                "id": "c",
+                "text": "Starting point."
+            },
+            {
                 "id": "d",
-                "text": "Generator wins."
+                "text": "Ideally, Generator produces perfect fakes and Discriminator guesses 50/50."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Balance.",
         "explanation": "At equilibrium, the generator captures the data distribution, and discriminator cannot distinguish real from fake."
     },
@@ -280,22 +280,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Audio analysis."
-            },
-            {
-                "id": "b",
-                "text": "Image classification on tail flukes (Siamese Networks/CNNs)."
-            },
-            {
-                "id": "c",
                 "text": "GPS."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Sonar."
+            },
+            {
+                "id": "c",
+                "text": "Image classification on tail flukes (Siamese Networks/CNNs)."
+            },
+            {
+                "id": "d",
+                "text": "Audio analysis."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Tails.",
         "explanation": "Kaggle Whale competitions often involve identifying whales by unique patterns on their tails."
     },
@@ -305,22 +305,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Deep Learning."
-            },
-            {
-                "id": "b",
                 "text": "Simple classification/clustering (small dataset)."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Big Data."
+            },
+            {
+                "id": "c",
+                "text": "Deep Learning."
             },
             {
                 "id": "d",
                 "text": "GANs."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Flowers.",
         "explanation": "It's a very small dataset usually used for basic ML testing, not deep learning."
     },
@@ -330,11 +330,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "CNNs on image data of characters."
+                "text": "RNNs on audio."
             },
             {
                 "id": "b",
-                "text": "RNNs on audio."
+                "text": "CNNs on image data of characters."
             },
             {
                 "id": "c",
@@ -345,7 +345,7 @@
                 "text": "Excel."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Handwritten script.",
         "explanation": "Similar to MNIST, but for Hindi script, solved optimally with CNNs."
     },
@@ -359,18 +359,18 @@
             },
             {
                 "id": "b",
-                "text": "Unpaired image-to-image translation (e.g., Horse to Zebra without paired examples)."
+                "text": "Video games."
             },
             {
                 "id": "c",
-                "text": "Video games."
+                "text": "Unpaired image-to-image translation (e.g., Horse to Zebra without paired examples)."
             },
             {
                 "id": "d",
                 "text": "Text to speech."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Unpaired translation.",
         "explanation": "It allows translating domains without having matching pairs (like summer to winter photos)."
     },
@@ -380,7 +380,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "MSE."
+                "text": "Contrastive loss."
             },
             {
                 "id": "b",
@@ -392,7 +392,7 @@
             },
             {
                 "id": "d",
-                "text": "Contrastive loss."
+                "text": "MSE."
             }
         ],
         "correctOptionId": "b",
@@ -409,7 +409,7 @@
             },
             {
                 "id": "b",
-                "text": "GANs / Autoencoders."
+                "text": "Cameras."
             },
             {
                 "id": "c",
@@ -417,10 +417,10 @@
             },
             {
                 "id": "d",
-                "text": "Cameras."
+                "text": "GANs / Autoencoders."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Generative.",
         "explanation": "They use generative networks to swap faces."
     },
@@ -434,7 +434,7 @@
             },
             {
                 "id": "b",
-                "text": "GANs."
+                "text": "PCA."
             },
             {
                 "id": "c",
@@ -442,7 +442,7 @@
             },
             {
                 "id": "d",
-                "text": "PCA."
+                "text": "GANs."
             }
         ],
         "correctOptionId": "a",
@@ -455,22 +455,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "CNNs."
-            },
-            {
-                "id": "b",
-                "text": "Linear Regression."
-            },
-            {
-                "id": "c",
                 "text": "Word2Vec."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Sorting."
+            },
+            {
+                "id": "c",
+                "text": "Linear Regression."
+            },
+            {
+                "id": "d",
+                "text": "CNNs."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Medical Imaging.",
         "explanation": "Medical imaging tasks are standard computer vision problems suitable for CNNs."
     },
@@ -480,22 +480,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Empty space."
+                "text": "Hard drive space."
             },
             {
                 "id": "b",
-                "text": "Compressed feature representation of data."
+                "text": "Empty space."
             },
             {
                 "id": "c",
-                "text": "Hard drive space."
+                "text": "Compressed feature representation of data."
             },
             {
                 "id": "d",
                 "text": "RAM."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Hidden features.",
         "explanation": "It's the space where the encoder maps the input."
     },
@@ -505,22 +505,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Loss of data."
+                "text": "Classification error."
             },
             {
                 "id": "b",
-                "text": "Difference between Original Input and Reconstructed Output."
-            },
-            {
-                "id": "c",
                 "text": "Adversarial loss."
             },
             {
+                "id": "c",
+                "text": "Loss of data."
+            },
+            {
                 "id": "d",
-                "text": "Classification error."
+                "text": "Difference between Original Input and Reconstructed Output."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Input vs Output.",
         "explanation": "The goal is to minimize this difference (e.g., using MSE)."
     },
@@ -530,22 +530,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "No."
-            },
-            {
-                "id": "b",
                 "text": "Yes, by generating synthetic samples to increase training set."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Only for text."
+            },
+            {
+                "id": "c",
+                "text": "No."
             },
             {
                 "id": "d",
                 "text": "Only for audio."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Synthetic data.",
         "explanation": "GANs can create realistic new samples to supplement small datasets."
     },
@@ -555,22 +555,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Depends on weather."
-            },
-            {
-                "id": "b",
-                "text": "GAN where generator is conditioned on class labels (e.g., generate a 'Cat')."
-            },
-            {
-                "id": "c",
                 "text": "Standard GAN."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Broken GAN."
+            },
+            {
+                "id": "c",
+                "text": "GAN where generator is conditioned on class labels (e.g., generate a 'Cat')."
+            },
+            {
+                "id": "d",
+                "text": "Depends on weather."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Control output.",
         "explanation": "It allows controlling the class of the generated image."
     },
@@ -580,11 +580,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "They are simple."
+                "text": "Instability, non-convergence, mode collapse."
             },
             {
                 "id": "b",
-                "text": "Instability, non-convergence, mode collapse."
+                "text": "Requires CPU."
             },
             {
                 "id": "c",
@@ -592,10 +592,10 @@
             },
             {
                 "id": "d",
-                "text": "Requires CPU."
+                "text": "They are simple."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Unstable.",
         "explanation": "Balancing two networks against each other is mathematically unstable."
     },
@@ -605,22 +605,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Classification."
-            },
-            {
-                "id": "b",
                 "text": "Training on normal data; anomalies will have high reconstruction error."
             },
             {
+                "id": "b",
+                "text": "Regression."
+            },
+            {
                 "id": "c",
-                "text": "Clustering."
+                "text": "Classification."
             },
             {
                 "id": "d",
-                "text": "Regression."
+                "text": "Clustering."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "High error for strange inputs.",
         "explanation": "The AE learns efficient compression for normal data but fails to reconstruct anomalies."
     },
@@ -630,22 +630,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Linear regression."
-            },
-            {
-                "id": "b",
-                "text": "Autoencoders / GANs (Pix2Pix)."
-            },
-            {
-                "id": "c",
                 "text": "Decision Tree."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "K-Means."
+            },
+            {
+                "id": "c",
+                "text": "Autoencoders / GANs (Pix2Pix)."
+            },
+            {
+                "id": "d",
+                "text": "Linear regression."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Image translation.",
         "explanation": "This is an image-to-image translation task."
     },
@@ -655,22 +655,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Data augmentation."
+                "text": "Generator."
             },
             {
                 "id": "b",
-                "text": "Compression / PCA."
+                "text": "Data augmentation."
             },
             {
                 "id": "c",
-                "text": "Generator."
+                "text": "Compression / PCA."
             },
             {
                 "id": "d",
                 "text": "Discriminator."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Compression.",
         "explanation": "It compresses high-dimensional input to low-dimensional latent code."
     },
@@ -680,22 +680,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Color of house."
+                "text": "Owner name."
             },
             {
                 "id": "b",
-                "text": "Price (Regression)."
-            },
-            {
-                "id": "c",
                 "text": "Address."
             },
             {
+                "id": "c",
+                "text": "Color of house."
+            },
+            {
                 "id": "d",
-                "text": "Owner name."
+                "text": "Price (Regression)."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Value.",
         "explanation": "Boston Housing etc. are classic regression problems."
     },
@@ -705,22 +705,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Being resolute."
-            },
-            {
-                "id": "b",
-                "text": "Upscaling low-res images to high-res using DL (SRGAN)."
-            },
-            {
-                "id": "c",
                 "text": "Zooming."
             },
             {
-                "id": "d",
+                "id": "b",
+                "text": "Being resolute."
+            },
+            {
+                "id": "c",
                 "text": "Cropping."
+            },
+            {
+                "id": "d",
+                "text": "Upscaling low-res images to high-res using DL (SRGAN)."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Enhance.",
         "explanation": "Generative models can hallucinate details to upscale images."
     },
@@ -730,11 +730,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Binary Classifier (Real vs Fake)."
+                "text": "Generator."
             },
             {
                 "id": "b",
-                "text": "Regressor."
+                "text": "Binary Classifier (Real vs Fake)."
             },
             {
                 "id": "c",
@@ -742,10 +742,10 @@
             },
             {
                 "id": "d",
-                "text": "Generator."
+                "text": "Regressor."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "True or False.",
         "explanation": "It classifies inputs as either coming from the dataset (1) or the generator (0)."
     }

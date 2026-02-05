@@ -5,22 +5,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Static images."
-            },
-            {
-                "id": "b",
-                "text": "Sequential data (time series, text, audio)."
-            },
-            {
-                "id": "c",
                 "text": "Databases."
             },
             {
-                "id": "d",
+                "id": "b",
+                "text": "Static images."
+            },
+            {
+                "id": "c",
                 "text": "Sorting."
+            },
+            {
+                "id": "d",
+                "text": "Sequential data (time series, text, audio)."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Sequence.",
         "explanation": "RNNs have connections that form directed cycles, allowing them to process sequences of data."
     },
@@ -34,18 +34,18 @@
             },
             {
                 "id": "b",
-                "text": "It maintains an internal state (hidden state) from previous time steps."
+                "text": "It is random."
             },
             {
                 "id": "c",
-                "text": "It uses only ReLU."
+                "text": "It maintains an internal state (hidden state) from previous time steps."
             },
             {
                 "id": "d",
-                "text": "It is random."
+                "text": "It uses only ReLU."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Memory.",
         "explanation": "The hidden state acts as the network's memory of the past."
     },
@@ -59,7 +59,7 @@
             },
             {
                 "id": "b",
-                "text": "Training algorithm for RNNs where the unrolled network is treated like a deep FFNN."
+                "text": "Sorting time."
             },
             {
                 "id": "c",
@@ -67,10 +67,10 @@
             },
             {
                 "id": "d",
-                "text": "Sorting time."
+                "text": "Training algorithm for RNNs where the unrolled network is treated like a deep FFNN."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Unrolling.",
         "explanation": "BPTT unfolds the RNN over time steps and applies standard backpropagation."
     },
@@ -80,7 +80,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Too fast."
+                "text": "Too much memory."
             },
             {
                 "id": "b",
@@ -88,11 +88,11 @@
             },
             {
                 "id": "c",
-                "text": "Too much memory."
+                "text": "Cannot handle numbers."
             },
             {
                 "id": "d",
-                "text": "Cannot handle numbers."
+                "text": "Too fast."
             }
         ],
         "correctOptionId": "b",
@@ -109,11 +109,11 @@
             },
             {
                 "id": "b",
-                "text": "Last State Time Machine"
+                "text": "Linear State Time Model"
             },
             {
                 "id": "c",
-                "text": "Linear State Time Model"
+                "text": "Last State Time Machine"
             },
             {
                 "id": "d",
@@ -130,22 +130,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Ground Unit."
-            },
-            {
-                "id": "b",
                 "text": "Gated Recurrent Unit."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Group Unit."
+            },
+            {
+                "id": "c",
+                "text": "Ground Unit."
             },
             {
                 "id": "d",
                 "text": "General Recurrent Unit."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Simplified LSTM.",
         "explanation": "GRU is a simplified variation of LSTM with fewer gates."
     },
@@ -159,18 +159,18 @@
             },
             {
                 "id": "b",
-                "text": "Reset Gate"
+                "text": "None."
             },
             {
                 "id": "c",
-                "text": "Output Gate"
+                "text": "Reset Gate"
             },
             {
                 "id": "d",
-                "text": "None."
+                "text": "Output Gate"
             }
         ],
-        "correctOptionId": "c",
+        "correctOptionId": "d",
         "hint": "GRU has no output gate.",
         "explanation": "GRU merges the cell state and hidden state, and lacks a separate output gate."
     },
@@ -180,7 +180,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Deletes the model."
+                "text": "Resets weights."
             },
             {
                 "id": "b",
@@ -192,7 +192,7 @@
             },
             {
                 "id": "d",
-                "text": "Resets weights."
+                "text": "Deletes the model."
             }
         ],
         "correctOptionId": "b",
@@ -205,22 +205,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Run twice as fast."
-            },
-            {
-                "id": "b",
                 "text": "Look at both past and future context at any point in time."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Use two CPUs."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Predict backwards only."
+            },
+            {
+                "id": "d",
+                "text": "Run twice as fast."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Future and Past.",
         "explanation": "Two RNNs are trained, one for forward and one for backward sequences."
     },
@@ -230,11 +230,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Image classification."
+                "text": "Machine Translation (e.g., English to French)."
             },
             {
                 "id": "b",
-                "text": "Machine Translation (e.g., English to French)."
+                "text": "Clustering."
             },
             {
                 "id": "c",
@@ -242,10 +242,10 @@
             },
             {
                 "id": "d",
-                "text": "Clustering."
+                "text": "Image classification."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Translation.",
         "explanation": "Seq2Seq models map an input sequence to an output sequence of potentially different length."
     },
@@ -263,11 +263,11 @@
             },
             {
                 "id": "c",
-                "text": "The output."
+                "text": "The bias."
             },
             {
                 "id": "d",
-                "text": "The bias."
+                "text": "The output."
             }
         ],
         "correctOptionId": "b",
@@ -280,22 +280,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "RNN"
-            },
-            {
-                "id": "b",
                 "text": "LSTM"
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "MLP"
+            },
+            {
+                "id": "c",
+                "text": "RNN"
             },
             {
                 "id": "d",
                 "text": "Perceptron"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Long Short-Term.",
         "explanation": "LSTM is explicitly designed to handle long-term dependencies."
     },
@@ -305,7 +305,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Forcing students to learn."
+                "text": "Using a big model."
             },
             {
                 "id": "b",
@@ -313,7 +313,7 @@
             },
             {
                 "id": "c",
-                "text": "Using a big model."
+                "text": "Forcing students to learn."
             },
             {
                 "id": "d",
@@ -330,7 +330,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Classification problem."
+                "text": "Clustering problem."
             },
             {
                 "id": "b",
@@ -338,7 +338,7 @@
             },
             {
                 "id": "c",
-                "text": "Clustering problem."
+                "text": "Classification problem."
             },
             {
                 "id": "d",
@@ -355,7 +355,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "A bed."
+                "text": "Output layer."
             },
             {
                 "id": "b",
@@ -363,11 +363,11 @@
             },
             {
                 "id": "c",
-                "text": "Output layer."
+                "text": "Input layer."
             },
             {
                 "id": "d",
-                "text": "Input layer."
+                "text": "A bed."
             }
         ],
         "correctOptionId": "b",
@@ -384,18 +384,18 @@
             },
             {
                 "id": "b",
-                "text": "Yes, 1D CNNs (Temporal ConvNets) are essentially competitive and faster."
-            },
-            {
-                "id": "c",
                 "text": "Only for images."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Maybe."
+            },
+            {
+                "id": "d",
+                "text": "Yes, 1D CNNs (Temporal ConvNets) are essentially competitive and faster."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "TCN.",
         "explanation": "1D CNNs can capture local patterns in sequences and are parallelizable."
     },
@@ -405,22 +405,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "1"
+                "text": "10"
             },
             {
                 "id": "b",
-                "text": "2"
-            },
-            {
-                "id": "c",
                 "text": "3 (Forget, Input, Output)"
             },
             {
+                "id": "c",
+                "text": "1"
+            },
+            {
                 "id": "d",
-                "text": "10"
+                "text": "2"
             }
         ],
-        "correctOptionId": "c",
+        "correctOptionId": "b",
         "hint": "In, Out, Forget.",
         "explanation": "The three gates control the flow of information."
     },
@@ -430,22 +430,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "ReLU"
-            },
-            {
-                "id": "b",
-                "text": "Sigmoid"
-            },
-            {
-                "id": "c",
                 "text": "Tanh"
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Linear"
+            },
+            {
+                "id": "c",
+                "text": "Sigmoid"
+            },
+            {
+                "id": "d",
+                "text": "ReLU"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "0 to 1.",
         "explanation": "Sigmoid outputs 0 to 1, acting as a switch (open/closed)."
     },
@@ -459,18 +459,18 @@
             },
             {
                 "id": "b",
-                "text": "Tanh"
-            },
-            {
-                "id": "c",
                 "text": "ReLU"
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Softmax"
+            },
+            {
+                "id": "d",
+                "text": "Tanh"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "-1 to 1.",
         "explanation": "Tanh is used to regulate the values flowing through the network."
     },
@@ -480,11 +480,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Sentiment Analysis (Sequence input -> Single label)."
+                "text": "Stock prediction."
             },
             {
                 "id": "b",
-                "text": "Translation."
+                "text": "Sentiment Analysis (Sequence input -> Single label)."
             },
             {
                 "id": "c",
@@ -492,10 +492,10 @@
             },
             {
                 "id": "d",
-                "text": "Stock prediction."
+                "text": "Translation."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Sequence to Label.",
         "explanation": "Input is a sequence of words, output is a single sentiment score."
     },
@@ -505,22 +505,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Machine Translation (Seq input -> Seq output)."
+                "text": "One to One."
             },
             {
                 "id": "b",
-                "text": "Classification."
+                "text": "Machine Translation (Seq input -> Seq output)."
             },
             {
                 "id": "c",
-                "text": "Regression."
+                "text": "Classification."
             },
             {
                 "id": "d",
-                "text": "One to One."
+                "text": "Regression."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Seq2Seq.",
         "explanation": "Input sequence maps to output sequence."
     },
@@ -530,22 +530,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "It uses integers."
+                "text": "It keeps no state."
             },
             {
                 "id": "b",
-                "text": "It has fewer parameters (2 gates vs 3 gates) and matrix operations."
+                "text": "It uses integers."
             },
             {
                 "id": "c",
-                "text": "It keeps no state."
+                "text": "It has fewer parameters (2 gates vs 3 gates) and matrix operations."
             },
             {
                 "id": "d",
                 "text": "It is written in C."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Simpler.",
         "explanation": "Less complexity means faster computation per step."
     },
@@ -555,22 +555,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Paying attention."
+                "text": "An error."
             },
             {
                 "id": "b",
-                "text": "Allows the model to focus on different parts of the input sequence when producing each output."
-            },
-            {
-                "id": "c",
                 "text": "A warning."
             },
             {
+                "id": "c",
+                "text": "Paying attention."
+            },
+            {
                 "id": "d",
-                "text": "An error."
+                "text": "Allows the model to focus on different parts of the input sequence when producing each output."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Focus.",
         "explanation": "Attention solves the bottleneck of compressing everything into a fixed-size context vector."
     },
@@ -580,22 +580,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Image Captioning (Image input -> Text sequence)."
-            },
-            {
-                "id": "b",
                 "text": "Translation."
             },
             {
+                "id": "b",
+                "text": "Image Captioning (Image input -> Text sequence)."
+            },
+            {
                 "id": "c",
-                "text": "Classification."
+                "text": "Clustering."
             },
             {
                 "id": "d",
-                "text": "Clustering."
+                "text": "Classification."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Single input -> Sequence.",
         "explanation": "One image generates a sequence of words."
     },
@@ -605,22 +605,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "To visualize and apply backpropagation (BPTT)."
+                "text": "To delete them."
             },
             {
                 "id": "b",
-                "text": "To flatten them."
+                "text": "To visualize and apply backpropagation (BPTT)."
             },
             {
                 "id": "c",
-                "text": "To delete them."
+                "text": "To flatten them."
             },
             {
                 "id": "d",
                 "text": "To save space."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Time steps.",
         "explanation": "Conceptualizing RNNs as unrolled across time steps allows applying standard chain rule."
     },
@@ -630,7 +630,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Batch dimension is 0 (N, L, H)."
+                "text": "No batch."
             },
             {
                 "id": "b",
@@ -638,14 +638,14 @@
             },
             {
                 "id": "c",
-                "text": "No batch."
+                "text": "Batch is last."
             },
             {
                 "id": "d",
-                "text": "Batch is last."
+                "text": "Batch dimension is 0 (N, L, H)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Inputs shape.",
         "explanation": "Standard RNNs in PyTorch default to `(Seq_Len, Batch, Hidden)`, `batch_first=True` changes it to `(Batch, Seq_Len, Hidden)`."
     },
@@ -655,7 +655,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Multiple RNN layers on top of each other."
+                "text": "RNNs in a pile."
             },
             {
                 "id": "b",
@@ -663,14 +663,14 @@
             },
             {
                 "id": "c",
-                "text": "RNNs in a pile."
+                "text": "Multiple RNN layers on top of each other."
             },
             {
                 "id": "d",
                 "text": "One RNN."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Deep RNN.",
         "explanation": "Output of one RNN layer becomes input to the next RNN layer."
     },
@@ -680,22 +680,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Zeros."
-            },
-            {
-                "id": "b",
                 "text": "Ones."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Random."
+            },
+            {
+                "id": "c",
+                "text": "Zeros."
             },
             {
                 "id": "d",
                 "text": "Inputs."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Empty memory.",
         "explanation": "Typically initialized to a vector of zeros."
     },
@@ -734,7 +734,7 @@
             },
             {
                 "id": "b",
-                "text": "Transformers (Attention Is All You Need)."
+                "text": "K-Means."
             },
             {
                 "id": "c",
@@ -742,10 +742,10 @@
             },
             {
                 "id": "d",
-                "text": "K-Means."
+                "text": "Transformers (Attention Is All You Need)."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Attention."
     }
 ]

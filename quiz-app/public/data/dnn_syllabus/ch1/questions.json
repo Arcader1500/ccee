@@ -5,22 +5,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Pixel"
-            },
-            {
-                "id": "b",
                 "text": "Neuron (Perceptron)"
             },
             {
+                "id": "b",
+                "text": "Pixel"
+            },
+            {
                 "id": "c",
-                "text": "Kernel"
+                "text": "Tensor"
             },
             {
                 "id": "d",
-                "text": "Tensor"
+                "text": "Kernel"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Brain cell.",
         "explanation": "A neuron (or perceptron) is the fundamental building block of specific types of artificial neural networks."
     },
@@ -30,7 +30,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Starts the computer."
+                "text": "Calculates error."
             },
             {
                 "id": "b",
@@ -38,11 +38,11 @@
             },
             {
                 "id": "c",
-                "text": "Calculates error."
+                "text": "Initializes weights."
             },
             {
                 "id": "d",
-                "text": "Initializes weights."
+                "text": "Starts the computer."
             }
         ],
         "correctOptionId": "b",
@@ -55,22 +55,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "ReLU"
+                "text": "Linear"
             },
             {
                 "id": "b",
-                "text": "Tanh"
-            },
-            {
-                "id": "c",
                 "text": "Sigmoid"
             },
             {
+                "id": "c",
+                "text": "Tanh"
+            },
+            {
                 "id": "d",
-                "text": "Linear"
+                "text": "ReLU"
             }
         ],
-        "correctOptionId": "c",
+        "correctOptionId": "b",
         "hint": "S-shaped curve.",
         "explanation": "The Sigmoid function squashes values to be between 0 and 1."
     },
@@ -80,22 +80,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Real Linear Unit"
-            },
-            {
-                "id": "b",
-                "text": "Rectified Linear Unit"
-            },
-            {
-                "id": "c",
                 "text": "Recursive Linear Unit"
             },
             {
-                "id": "d",
+                "id": "b",
+                "text": "Real Linear Unit"
+            },
+            {
+                "id": "c",
                 "text": "Random Elu"
+            },
+            {
+                "id": "d",
+                "text": "Rectified Linear Unit"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Most popular.",
         "explanation": "ReLU (Rectified Linear Unit) is f(x) = max(0, x)."
     },
@@ -105,11 +105,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "To charge money."
+                "text": "To save memory."
             },
             {
                 "id": "b",
-                "text": "To measure how far the estimated value is from the true value."
+                "text": "To charge money."
             },
             {
                 "id": "c",
@@ -117,10 +117,10 @@
             },
             {
                 "id": "d",
-                "text": "To save memory."
+                "text": "To measure how far the estimated value is from the true value."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Measure of error.",
         "explanation": "The cost function quantifies the error between predicted outputs and actual targets."
     },
@@ -130,22 +130,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Walking down a hill."
-            },
-            {
-                "id": "b",
-                "text": "An optimization algorithm used to minimize some function by iteratively moving in the direction of steepest descent."
-            },
-            {
-                "id": "c",
                 "text": "A sorting algorithm."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "A visualization technique."
+            },
+            {
+                "id": "c",
+                "text": "Walking down a hill."
+            },
+            {
+                "id": "d",
+                "text": "An optimization algorithm used to minimize some function by iteratively moving in the direction of steepest descent."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Minimize cost.",
         "explanation": "Gradient Descent is mostly used to update the weights of the neural network to minimize the cost function."
     },
@@ -159,18 +159,18 @@
             },
             {
                 "id": "b",
-                "text": "Algorithm for computing the gradient of the cost function with respect to the weights."
-            },
-            {
-                "id": "c",
                 "text": "Deleting weights."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Randomizing weights."
+            },
+            {
+                "id": "d",
+                "text": "Algorithm for computing the gradient of the cost function with respect to the weights."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Propagate error back.",
         "explanation": "Backpropagation is the essence of neural net training. It effectively distributes the error back through the network layers."
     },
@@ -180,11 +180,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "0 to 1"
+                "text": "-1 to 1"
             },
             {
                 "id": "b",
-                "text": "-1 to 1"
+                "text": "0 to 1"
             },
             {
                 "id": "c",
@@ -195,7 +195,7 @@
                 "text": "-infinity to infinity"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Zero centered.",
         "explanation": "Tanh squashes a real-valued number to the range [-1, 1]."
     },
@@ -205,22 +205,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Nothing."
+                "text": "Always zero."
             },
             {
                 "id": "b",
-                "text": "Allows shifting the activation function to the left or right."
-            },
-            {
-                "id": "c",
                 "text": "Multiplies the input."
             },
             {
+                "id": "c",
+                "text": "Nothing."
+            },
+            {
                 "id": "d",
-                "text": "Always zero."
+                "text": "Allows shifting the activation function to the left or right."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Shift.",
         "explanation": "Bias acts like the intercept in a linear equation, shifting the activation function."
     },
@@ -230,11 +230,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Convergence is faster."
+                "text": "It may overshoot the minimum and fail to converge."
             },
             {
                 "id": "b",
-                "text": "It may overshoot the minimum and fail to converge."
+                "text": "Accuracy increases."
             },
             {
                 "id": "c",
@@ -242,10 +242,10 @@
             },
             {
                 "id": "d",
-                "text": "Accuracy increases."
+                "text": "Convergence is faster."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Overshoot.",
         "explanation": "A large learning rate can cause the model to diverge or oscillate around the minimum."
     },
@@ -255,11 +255,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "A long time."
+                "text": "One complete pass of the training dataset through the algorithm."
             },
             {
                 "id": "b",
-                "text": "One complete pass of the training dataset through the algorithm."
+                "text": "A long time."
             },
             {
                 "id": "c",
@@ -270,7 +270,7 @@
                 "text": "One second."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Full pass.",
         "explanation": "An epoch is one full cycle through the entire training dataset."
     },
@@ -280,11 +280,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "We don't."
+                "text": "To learn complex patterns; otherwise, the whole network is just a linear regression."
             },
             {
                 "id": "b",
-                "text": "To learn complex patterns; otherwise, the whole network is just a linear regression."
+                "text": "We don't."
             },
             {
                 "id": "c",
@@ -295,7 +295,7 @@
                 "text": "To use GPUs."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Stacking linear is linear.",
         "explanation": "Without non-linearity, a multi-layer neural network is mathematically equivalent to a single linear layer."
     },
@@ -305,7 +305,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "ReLU is deprecated."
+                "text": "ReLU values get too large."
             },
             {
                 "id": "b",
@@ -313,11 +313,11 @@
             },
             {
                 "id": "c",
-                "text": "ReLU values get too large."
+                "text": "ReLU is slow."
             },
             {
                 "id": "d",
-                "text": "ReLU is slow."
+                "text": "ReLU is deprecated."
             }
         ],
         "correctOptionId": "b",
@@ -334,7 +334,7 @@
             },
             {
                 "id": "b",
-                "text": "Binary Cross-Entropy (Log Loss)"
+                "text": "Hinge Loss"
             },
             {
                 "id": "c",
@@ -342,10 +342,10 @@
             },
             {
                 "id": "d",
-                "text": "Hinge Loss"
+                "text": "Binary Cross-Entropy (Log Loss)"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Log loss.",
         "explanation": "Binary Cross-Entropy is the standard loss function for binary classification problems."
     },
@@ -355,7 +355,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Calculating gradients."
+                "text": "Updating weights."
             },
             {
                 "id": "b",
@@ -363,11 +363,11 @@
             },
             {
                 "id": "c",
-                "text": "Updating weights."
+                "text": "Shuffling data."
             },
             {
                 "id": "d",
-                "text": "Shuffling data."
+                "text": "Calculating gradients."
             }
         ],
         "correctOptionId": "b",
@@ -388,14 +388,14 @@
             },
             {
                 "id": "c",
-                "text": "Random small numbers."
+                "text": "The input data."
             },
             {
                 "id": "d",
-                "text": "The input data."
+                "text": "Random small numbers."
             }
         ],
-        "correctOptionId": "c",
+        "correctOptionId": "d",
         "hint": "Break symmetry.",
         "explanation": "Weights are initialized randomly to break symmetry; if all were 0, all neurons would learn the same thing."
     },
@@ -405,22 +405,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "1"
-            },
-            {
-                "id": "b",
-                "text": "sigmoid(x) * (1 - sigmoid(x))"
-            },
-            {
-                "id": "c",
                 "text": "x"
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "0"
+            },
+            {
+                "id": "c",
+                "text": "sigmoid(x) * (1 - sigmoid(x))"
+            },
+            {
+                "id": "d",
+                "text": "1"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "y times (1-y).",
         "explanation": "The derivative of f(x) = sigmoid(x) is f(x)(1 - f(x))."
     },
@@ -434,18 +434,18 @@
             },
             {
                 "id": "b",
-                "text": "Gradient descent might get stuck in a local minimum instead of finding the best global minimum."
-            },
-            {
-                "id": "c",
                 "text": "Global is worse."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Local is always better."
+            },
+            {
+                "id": "d",
+                "text": "Gradient descent might get stuck in a local minimum instead of finding the best global minimum."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Getting stuck in a valley.",
         "explanation": "Non-convex cost functions have multiple valleys; we want the deepest one (global), but simplistic algorithms might settle in a shallow one (local)."
     },
@@ -455,22 +455,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Weights."
-            },
-            {
-                "id": "b",
                 "text": "Biases."
             },
             {
+                "id": "b",
+                "text": "Input features."
+            },
+            {
                 "id": "c",
-                "text": "Learning Rate, Number of layers."
+                "text": "Weights."
             },
             {
                 "id": "d",
-                "text": "Input features."
+                "text": "Learning Rate, Number of layers."
             }
         ],
-        "correctOptionId": "c",
+        "correctOptionId": "d",
         "hint": "Settings.",
         "explanation": "Hyperparameters are set before training (e.g., learning rate, architecture), unlike parameters (weights) which are learned."
     },
@@ -484,18 +484,18 @@
             },
             {
                 "id": "b",
-                "text": "Output layer of multi-class classification to represent probabilities."
-            },
-            {
-                "id": "c",
                 "text": "Hidden layers usually."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Regression."
+            },
+            {
+                "id": "d",
+                "text": "Output layer of multi-class classification to represent probabilities."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Probabilities sum to 1.",
         "explanation": "Softmax converts a vector of numbers into a vector of probabilities that sum to 1, useful for multi-class classification."
     },
@@ -505,22 +505,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Updates weights after seeing all data."
-            },
-            {
-                "id": "b",
-                "text": "Updates weights after each single training example."
-            },
-            {
-                "id": "c",
                 "text": "Never updates weights."
             },
             {
-                "id": "d",
+                "id": "b",
+                "text": "Updates weights after seeing all data."
+            },
+            {
+                "id": "c",
                 "text": "Random weights."
+            },
+            {
+                "id": "d",
+                "text": "Updates weights after each single training example."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Stochastic means random sample.",
         "explanation": "SGD updates the model's parameters using the gradient calculated from a single training example."
     },
@@ -530,7 +530,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "1"
+                "text": "10"
             },
             {
                 "id": "b",
@@ -538,14 +538,14 @@
             },
             {
                 "id": "c",
-                "text": "10"
+                "text": "1"
             },
             {
                 "id": "d",
                 "text": "0"
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "0 or 1.",
         "explanation": "One output neuron (with sigmoid) is sufficient to represent probability P(y=1)."
     },
@@ -555,22 +555,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "The input reduces the neuron's activation."
-            },
-            {
-                "id": "b",
                 "text": "The input increases activation."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Error."
+            },
+            {
+                "id": "c",
+                "text": "The input reduces the neuron's activation."
             },
             {
                 "id": "d",
                 "text": "Input is ignored."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Inhibitory.",
         "explanation": "A negative weight means there is a negative correlation/inhibitory relationship between input and output."
     },
@@ -584,18 +584,18 @@
             },
             {
                 "id": "b",
-                "text": "A variant of ReLU that allows a small gradient when the unit is not active (x < 0)."
+                "text": "Step function."
             },
             {
                 "id": "c",
-                "text": "Same as Sigmoid."
+                "text": "A variant of ReLU that allows a small gradient when the unit is not active (x < 0)."
             },
             {
                 "id": "d",
-                "text": "Step function."
+                "text": "Same as Sigmoid."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Leaks for negative values.",
         "explanation": "Leaky ReLU has a small slope for negative values to solve the Dying ReLU problem."
     },
@@ -605,22 +605,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "It's slower."
-            },
-            {
-                "id": "b",
                 "text": "Balance between robustness of Batch and speed of SGD."
             },
             {
+                "id": "b",
+                "text": "No reason."
+            },
+            {
                 "id": "c",
-                "text": "To use less RAM only."
+                "text": "It's slower."
             },
             {
                 "id": "d",
-                "text": "No reason."
+                "text": "To use less RAM only."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Best of both worlds.",
         "explanation": "It provides a more stable convergence than SGD and is more efficient than Batch GD."
     },
@@ -630,22 +630,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Nothing."
-            },
-            {
-                "id": "b",
                 "text": "It is the mathematical foundation of Backpropagation."
             },
             {
+                "id": "b",
+                "text": "Nothing."
+            },
+            {
                 "id": "c",
-                "text": "Forward pass."
+                "text": "Initialization."
             },
             {
                 "id": "d",
-                "text": "Initialization."
+                "text": "Forward pass."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Derivatives of composite functions.",
         "explanation": "Backpropagation uses the chain rule to compute gradients of the cost function with respect to weights."
     },
@@ -655,22 +655,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Nothing."
+                "text": "Use random weights."
             },
             {
                 "id": "b",
-                "text": "Normalize/Scale them."
+                "text": "Nothing."
             },
             {
                 "id": "c",
-                "text": "Delete large features."
+                "text": "Normalize/Scale them."
             },
             {
                 "id": "d",
-                "text": "Use random weights."
+                "text": "Delete large features."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Normalization.",
         "explanation": "Feature scaling speeds up gradient descent and prevents weights from skewed updates."
     },
@@ -680,22 +680,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "The color."
-            },
-            {
-                "id": "b",
                 "text": "Number of layers and number of neurons in each layer."
             },
             {
+                "id": "b",
+                "text": "The learning rate."
+            },
+            {
                 "id": "c",
-                "text": "The data."
+                "text": "The color."
             },
             {
                 "id": "d",
-                "text": "The learning rate."
+                "text": "The data."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Shape.",
         "explanation": "Ideally 'architecture' refers to the arrangement of neurons and connections."
     },
@@ -705,22 +705,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Yes."
+                "text": "Maybe."
             },
             {
                 "id": "b",
-                "text": "No, because XOR is not linearly separable."
+                "text": "Yes."
             },
             {
                 "id": "c",
-                "text": "Maybe."
+                "text": "No, because XOR is not linearly separable."
             },
             {
                 "id": "d",
                 "text": "Only with ReLU."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Minsky and Papert.",
         "explanation": "A single linear perceptron cannot solve non-linearly separable problems like XOR."
     },
@@ -730,22 +730,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "A layer you can't see."
-            },
-            {
-                "id": "b",
                 "text": "Layers between input and output layers."
             },
             {
+                "id": "b",
+                "text": "A layer you can't see."
+            },
+            {
                 "id": "c",
-                "text": "The last layer."
+                "text": "Encrypted layer."
             },
             {
                 "id": "d",
-                "text": "Encrypted layer."
+                "text": "The last layer."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "In between.",
         "explanation": "Hidden layers perform intermediate computations and feature extraction."
     }

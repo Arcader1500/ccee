@@ -5,22 +5,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Type of deep neural network specialized for processing structured grid data like images."
-            },
-            {
-                "id": "b",
-                "text": "A network for text only."
-            },
-            {
-                "id": "c",
                 "text": "A simple list of rules."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "A database."
+            },
+            {
+                "id": "c",
+                "text": "Type of deep neural network specialized for processing structured grid data like images."
+            },
+            {
+                "id": "d",
+                "text": "A network for text only."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Image processing NN.",
         "explanation": "Uses convolutional layers to learn local patterns (edges, textures)."
     },
@@ -30,22 +30,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "A layer that applies learned filters to find features."
-            },
-            {
-                "id": "b",
                 "text": "A layer that sorts pixels."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "A fully connected layer."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Input layer."
+            },
+            {
+                "id": "d",
+                "text": "A layer that applies learned filters to find features."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Feature extractor.",
         "explanation": "The core building block of a CNN."
     },
@@ -55,22 +55,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "To reduce the spatial dimensions (Width/Height) of the feature maps, reducing parameters."
-            },
-            {
-                "id": "b",
-                "text": "To add more pixels."
-            },
-            {
-                "id": "c",
                 "text": "To change colors."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "To save the image."
+            },
+            {
+                "id": "c",
+                "text": "To add more pixels."
+            },
+            {
+                "id": "d",
+                "text": "To reduce the spatial dimensions (Width/Height) of the feature maps, reducing parameters."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Downsampling.",
         "explanation": "Makes the network invariant to small shifts in the input."
     },
@@ -80,22 +80,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Activation function that outputs input if positive, else 0."
+                "text": "A pooling method."
             },
             {
                 "id": "b",
-                "text": "A type of CNN."
+                "text": "Activation function that outputs input if positive, else 0."
             },
             {
                 "id": "c",
-                "text": "A pooling method."
+                "text": "A type of CNN."
             },
             {
                 "id": "d",
                 "text": "A layer type."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "f(x) = max(0, x).",
         "explanation": "Standard non-linear activation for CNNs to speed up training."
     },
@@ -130,22 +130,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "The distance the filter moves (slides) across the image."
-            },
-            {
-                "id": "b",
-                "text": "Size of the filter."
-            },
-            {
-                "id": "c",
                 "text": "Depth of the network."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Speed of training."
+            },
+            {
+                "id": "c",
+                "text": "The distance the filter moves (slides) across the image."
+            },
+            {
+                "id": "d",
+                "text": "Size of the filter."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Step size.",
         "explanation": "Stride > 1 results in downsampling."
     },
@@ -155,11 +155,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Won ImageNet competition by a large margin, launching the Deep Learning revolution."
+                "text": "Built by Einstein."
             },
             {
                 "id": "b",
-                "text": "Built by Einstein."
+                "text": "Was a very shallow network."
             },
             {
                 "id": "c",
@@ -167,10 +167,10 @@
             },
             {
                 "id": "d",
-                "text": "Was a very shallow network."
+                "text": "Won ImageNet competition by a large margin, launching the Deep Learning revolution."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Deep CV breakthrough.",
         "explanation": "Proved that deep CNNs on GPUs outperfrom hand-crafted features."
     },
@@ -180,22 +180,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Skip connections (Residual blocks) to allow training very deep networks (100+ layers)."
-            },
-            {
-                "id": "b",
-                "text": "Uses no convolution."
-            },
-            {
-                "id": "c",
                 "text": "Is very thin."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Only for text."
+            },
+            {
+                "id": "c",
+                "text": "Skip connections (Residual blocks) to allow training very deep networks (100+ layers)."
+            },
+            {
+                "id": "d",
+                "text": "Uses no convolution."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Solving vanishing gradients.",
         "explanation": "Helps gradients flow through much deeper layers without fading."
     },
@@ -205,22 +205,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Classification + Localization (predicting bounding boxes and labels for multiple objects)."
-            },
-            {
-                "id": "b",
-                "text": "Identifying image category."
-            },
-            {
-                "id": "c",
                 "text": "Pixel-wise coloring."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Deleting objects."
+            },
+            {
+                "id": "c",
+                "text": "Identifying image category."
+            },
+            {
+                "id": "d",
+                "text": "Classification + Localization (predicting bounding boxes and labels for multiple objects)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Boxes and labels.",
         "explanation": "Answers 'What is it?' and 'Where is it?'."
     },
@@ -230,7 +230,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "You Only Look Once."
+                "text": "Yellow Object Level Optimizer."
             },
             {
                 "id": "b",
@@ -238,14 +238,14 @@
             },
             {
                 "id": "c",
-                "text": "Yellow Object Level Optimizer."
+                "text": "You Only Look Once."
             },
             {
                 "id": "d",
                 "text": "Yellow One Logic Only."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Fast detection.",
         "explanation": "Processes the whole image in one single pass, making it very fast for real-time video."
     },
@@ -255,22 +255,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Classifying every pixel into a category."
+                "text": "Summarizing image."
             },
             {
                 "id": "b",
-                "text": "Classifying every object but not pixels."
-            },
-            {
-                "id": "c",
                 "text": "Only detecting edges."
             },
             {
+                "id": "c",
+                "text": "Classifying every object but not pixels."
+            },
+            {
                 "id": "d",
-                "text": "Summarizing image."
+                "text": "Classifying every pixel into a category."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Pixel-level classification.",
         "explanation": "Example: Every pixel belonging to a 'tree' is colored green."
     },
@@ -280,22 +280,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Different pixels belonging to different individuals of the SAME class (e.g., separate People)."
+                "text": "Classification only."
             },
             {
                 "id": "b",
-                "text": "Only one segment."
+                "text": "Different pixels belonging to different individuals of the SAME class (e.g., separate People)."
             },
             {
                 "id": "c",
-                "text": "Classification only."
+                "text": "Only one segment."
             },
             {
                 "id": "d",
                 "text": "Object detection box."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Semantic + Detection.",
         "explanation": "Mask R-CNN is a popular architecture for this."
     },
@@ -309,11 +309,11 @@
             },
             {
                 "id": "b",
-                "text": "Copying files between computers."
+                "text": "Teaching a model 2 things at once."
             },
             {
                 "id": "c",
-                "text": "Teaching a model 2 things at once."
+                "text": "Copying files between computers."
             },
             {
                 "id": "d",
@@ -338,11 +338,11 @@
             },
             {
                 "id": "c",
-                "text": "Buying more storage."
+                "text": "Writing more labels."
             },
             {
                 "id": "d",
-                "text": "Writing more labels."
+                "text": "Buying more storage."
             }
         ],
         "correctOptionId": "a",
@@ -359,7 +359,7 @@
             },
             {
                 "id": "b",
-                "text": "At the end (for classification)."
+                "text": "Never used."
             },
             {
                 "id": "c",
@@ -367,10 +367,10 @@
             },
             {
                 "id": "d",
-                "text": "Never used."
+                "text": "At the end (for classification)."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Classification head.",
         "explanation": "Flattened feature maps are fed into dense layers to produce final labels."
     },
@@ -384,11 +384,11 @@
             },
             {
                 "id": "b",
-                "text": "Being very fast."
+                "text": "No pooling."
             },
             {
                 "id": "c",
-                "text": "No pooling."
+                "text": "Being very fast."
             },
             {
                 "id": "d",
@@ -409,11 +409,11 @@
             },
             {
                 "id": "b",
-                "text": "Measuring speed."
+                "text": "Counting labels."
             },
             {
                 "id": "c",
-                "text": "Counting labels."
+                "text": "Measuring speed."
             },
             {
                 "id": "d",
@@ -430,11 +430,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Reduce number of channels using 1x1 convolution (computationally efficient)."
+                "text": "Slow down the model."
             },
             {
                 "id": "b",
-                "text": "Slow down the model."
+                "text": "Stop the model."
             },
             {
                 "id": "c",
@@ -442,10 +442,10 @@
             },
             {
                 "id": "d",
-                "text": "Stop the model."
+                "text": "Reduce number of channels using 1x1 convolution (computationally efficient)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Dimension reduction.",
         "explanation": "Introduced in Inception and ResNet to handle deeper models efficiently."
     },
@@ -455,22 +455,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Averaging all pixels in each feature map channel into a single value."
-            },
-            {
-                "id": "b",
-                "text": "Taking average of whole dataset."
-            },
-            {
-                "id": "c",
                 "text": "A type of CNN."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Deleting data."
+            },
+            {
+                "id": "c",
+                "text": "Taking average of whole dataset."
+            },
+            {
+                "id": "d",
+                "text": "Averaging all pixels in each feature map channel into a single value."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Alternative to Flatten.",
         "explanation": "Reduces parameters significantly compared to fully connected layers."
     },
@@ -484,7 +484,7 @@
             },
             {
                 "id": "b",
-                "text": "Edge detection."
+                "text": "No effect."
             },
             {
                 "id": "c",
@@ -492,7 +492,7 @@
             },
             {
                 "id": "d",
-                "text": "No effect."
+                "text": "Edge detection."
             }
         ],
         "correctOptionId": "a",
@@ -505,22 +505,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Two networks (Generator and Discriminator) competing to create realistic images."
-            },
-            {
-                "id": "b",
                 "text": "A network for classification."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Global Area Network."
+            },
+            {
+                "id": "c",
+                "text": "Two networks (Generator and Discriminator) competing to create realistic images."
             },
             {
                 "id": "d",
                 "text": "Sorting algorithm."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Synthetic data generation.",
         "explanation": "Generator creates images; Discriminator tries to tell which is real/fake."
     },
@@ -530,22 +530,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Regions with CNN (pioneer in object detection using region proposals)."
+                "text": "Robot CNN."
             },
             {
                 "id": "b",
-                "text": "Random CNN."
-            },
-            {
-                "id": "c",
                 "text": "Recursive CNN."
             },
             {
+                "id": "c",
+                "text": "Random CNN."
+            },
+            {
                 "id": "d",
-                "text": "Robot CNN."
+                "text": "Regions with CNN (pioneer in object detection using region proposals)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Regional object detection.",
         "explanation": "Led to Faster R-CNN and Mask R-CNN development."
     },
@@ -555,22 +555,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Face Verification / Similarity tasks."
+                "text": "Image segmentation."
             },
             {
                 "id": "b",
-                "text": "Object detection."
-            },
-            {
-                "id": "c",
                 "text": "Generating text."
             },
             {
+                "id": "c",
+                "text": "Object detection."
+            },
+            {
                 "id": "d",
-                "text": "Image segmentation."
+                "text": "Face Verification / Similarity tasks."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Twin networks.",
         "explanation": "Compares two images to see if they are the same person/object."
     },
@@ -580,22 +580,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Ability to recognize object even if it is rotated, scaled, or shifted."
+                "text": "Binary labels."
             },
             {
                 "id": "b",
-                "text": "Model never changing."
-            },
-            {
-                "id": "c",
                 "text": "Fixed resolution."
             },
             {
+                "id": "c",
+                "text": "Model never changing."
+            },
+            {
                 "id": "d",
-                "text": "Binary labels."
+                "text": "Ability to recognize object even if it is rotated, scaled, or shifted."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Robust recognition.",
         "explanation": "CNNs (especially with pooling) are robust to small translations."
     },
@@ -605,7 +605,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Object Detection."
+                "text": "Memory use."
             },
             {
                 "id": "b",
@@ -613,14 +613,14 @@
             },
             {
                 "id": "c",
-                "text": "Memory use."
+                "text": "Object Detection."
             },
             {
                 "id": "d",
                 "text": "Training time."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Performance metric.",
         "explanation": "Calculates precision across different categories and IOU thresholds."
     },
@@ -630,22 +630,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Predefined boxes with fixed ratios used as reference for model to predict offsets."
+                "text": "Deleting data."
             },
             {
                 "id": "b",
-                "text": "Boxes made of metal."
+                "text": "Predefined boxes with fixed ratios used as reference for model to predict offsets."
             },
             {
                 "id": "c",
-                "text": "Final boxes."
+                "text": "Boxes made of metal."
             },
             {
                 "id": "d",
-                "text": "Deleting data."
+                "text": "Final boxes."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Standard priors.",
         "explanation": "Used in YOLO and Faster R-CNN to handle objects of different shapes."
     },
@@ -655,7 +655,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Applying the artistic style of one image to the content of another."
+                "text": "Image cropping."
             },
             {
                 "id": "b",
@@ -663,14 +663,14 @@
             },
             {
                 "id": "c",
-                "text": "Copying code style."
+                "text": "Applying the artistic style of one image to the content of another."
             },
             {
                 "id": "d",
-                "text": "Image cropping."
+                "text": "Copying code style."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Neural style transfer.",
         "explanation": "Uses CNN layer activations to separate and recombine style and content."
     },
@@ -680,22 +680,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Training loss is much lower than validation loss."
+                "text": "Data is clean."
             },
             {
                 "id": "b",
-                "text": "Training takes too long."
-            },
-            {
-                "id": "c",
                 "text": "Model is small."
             },
             {
+                "id": "c",
+                "text": "Training loss is much lower than validation loss."
+            },
+            {
                 "id": "d",
-                "text": "Data is clean."
+                "text": "Training takes too long."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Generalization gap.",
         "explanation": "Model memorizes training images instead of learning features."
     },
@@ -705,22 +705,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Normalizing layer outputs to have zero mean and unit variance for training stability."
-            },
-            {
-                "id": "b",
                 "text": "Sorting images."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Adding more pixels."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Binary search."
+            },
+            {
+                "id": "d",
+                "text": "Normalizing layer outputs to have zero mean and unit variance for training stability."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Speed up training.",
         "explanation": "Reduces internal covariate shift and allows higher learning rates."
     },
@@ -730,7 +730,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "14 million labels and 22,000 categories."
+                "text": "1,000"
             },
             {
                 "id": "b",
@@ -738,14 +738,14 @@
             },
             {
                 "id": "c",
-                "text": "1,000"
+                "text": "Infinite."
             },
             {
                 "id": "d",
-                "text": "Infinite."
+                "text": "14 million labels and 22,000 categories."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Massive dataset.",
         "explanation": "Benchmark dataset that drove progress in vision research."
     }

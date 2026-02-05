@@ -30,7 +30,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Converts written text into synthesized speech."
+                "text": "Corrects typos."
             },
             {
                 "id": "b",
@@ -38,14 +38,14 @@
             },
             {
                 "id": "c",
-                "text": "Reads minds."
+                "text": "Converts written text into synthesized speech."
             },
             {
                 "id": "d",
-                "text": "Corrects typos."
+                "text": "Reads minds."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Speech synthesis.",
         "explanation": "Allows computers to 'speak' to users."
     },
@@ -59,15 +59,15 @@
             },
             {
                 "id": "b",
-                "text": "Study of word origins."
+                "text": "Coding for audio."
             },
             {
                 "id": "c",
-                "text": "Study of grammar."
+                "text": "Study of word origins."
             },
             {
                 "id": "d",
-                "text": "Coding for audio."
+                "text": "Study of grammar."
             }
         ],
         "correctOptionId": "a",
@@ -80,11 +80,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "The smallest unit of sound in a language that can distinguish one word from another."
+                "text": "A unit of volume."
             },
             {
                 "id": "b",
-                "text": "A type of microphone."
+                "text": "The smallest unit of sound in a language that can distinguish one word from another."
             },
             {
                 "id": "c",
@@ -92,10 +92,10 @@
             },
             {
                 "id": "d",
-                "text": "A unit of volume."
+                "text": "A type of microphone."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Sound unit.",
         "explanation": "Example: /p/ and /b/ in 'pin' and 'bin'."
     },
@@ -105,7 +105,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "A visual representation of the spectrum of frequencies of a signal as it varies with time."
+                "text": "Type of headset."
             },
             {
                 "id": "b",
@@ -117,10 +117,10 @@
             },
             {
                 "id": "d",
-                "text": "Type of headset."
+                "text": "A visual representation of the spectrum of frequencies of a signal as it varies with time."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Time-Frequency plot.",
         "explanation": "Allows 'seeing' the audio content across different frequencies."
     },
@@ -155,7 +155,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Number of samples of audio carried per second (e.g., 44.1 kHz)."
+                "text": "To change pitch."
             },
             {
                 "id": "b",
@@ -167,10 +167,10 @@
             },
             {
                 "id": "d",
-                "text": "To change pitch."
+                "text": "Number of samples of audio carried per second (e.g., 44.1 kHz)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Digital conversion.",
         "explanation": "Determines the maximum frequency that can be captured (Nyquist theorem)."
     },
@@ -180,22 +180,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Determining WHO is speaking."
-            },
-            {
-                "id": "b",
-                "text": "Determining WHAT is being said."
-            },
-            {
-                "id": "c",
                 "text": "Fixing a speaker."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Muting a speaker."
+            },
+            {
+                "id": "c",
+                "text": "Determining WHO is speaking."
+            },
+            {
+                "id": "d",
+                "text": "Determining WHAT is being said."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Voice biometrics.",
         "explanation": "Recognizing the individual voice print."
     },
@@ -205,22 +205,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Listening for specific words like 'Hey Siri' or 'Alexa' to activate a device."
+                "text": "Alarm clock."
             },
             {
                 "id": "b",
-                "text": "Detecting if words are awake."
-            },
-            {
-                "id": "c",
                 "text": "Dictionary check."
             },
             {
+                "id": "c",
+                "text": "Detecting if words are awake."
+            },
+            {
                 "id": "d",
-                "text": "Alarm clock."
+                "text": "Listening for specific words like 'Hey Siri' or 'Alexa' to activate a device."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Trigger word.",
         "explanation": "Low-power, local processing that triggers full ASR."
     },
@@ -230,11 +230,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "The rhythm, stress, and intonation of speech."
+                "text": "Writing code for sound."
             },
             {
                 "id": "b",
-                "text": "Writing code for sound."
+                "text": "The dictionary."
             },
             {
                 "id": "c",
@@ -242,10 +242,10 @@
             },
             {
                 "id": "d",
-                "text": "The dictionary."
+                "text": "The rhythm, stress, and intonation of speech."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Melody of speech.",
         "explanation": "Conveys emotion and sentence structure (e.g., question vs statement)."
     },
@@ -263,11 +263,11 @@
             },
             {
                 "id": "c",
-                "text": "Binary and Hex."
+                "text": "Image and text."
             },
             {
                 "id": "d",
-                "text": "Image and text."
+                "text": "Binary and Hex."
             }
         ],
         "correctOptionId": "a",
@@ -280,22 +280,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Model the transitions between speech states/phonemes."
+                "text": "Delete noise."
             },
             {
                 "id": "b",
-                "text": "Compress audio."
-            },
-            {
-                "id": "c",
                 "text": "Play audio."
             },
             {
+                "id": "c",
+                "text": "Compress audio."
+            },
+            {
                 "id": "d",
-                "text": "Delete noise."
+                "text": "Model the transitions between speech states/phonemes."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "State transitions.",
         "explanation": "Classical ASR models phonemes as states in an HMM."
     },
@@ -305,11 +305,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Synthesizes the actual audio waveform from linguistic features or spectrograms."
+                "text": "Records voice."
             },
             {
                 "id": "b",
-                "text": "Records voice."
+                "text": "Mutes audio."
             },
             {
                 "id": "c",
@@ -317,10 +317,10 @@
             },
             {
                 "id": "d",
-                "text": "Mutes audio."
+                "text": "Synthesizes the actual audio waveform from linguistic features or spectrograms."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Waveform generation.",
         "explanation": "The final stage where the 'robotic' or 'human' sound is produced (e.g., WaveNet)."
     },
@@ -330,22 +330,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Process of partitioning an audio stream into segments according to speaker identity ('Who spoke when')."
+                "text": "Increasing speed."
             },
             {
                 "id": "b",
-                "text": "Keeping a diary."
-            },
-            {
-                "id": "c",
                 "text": "Deleting audio."
             },
             {
+                "id": "c",
+                "text": "Keeping a diary."
+            },
+            {
                 "id": "d",
-                "text": "Increasing speed."
+                "text": "Process of partitioning an audio stream into segments according to speaker identity ('Who spoke when')."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Speaker separation.",
         "explanation": "Essential for transcribing meetings with multiple participants."
     },
@@ -355,22 +355,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Removing background noise to improve clarity and ASR accuracy."
-            },
-            {
-                "id": "b",
                 "text": "Talking louder."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Muting the microphone."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Shouting 'Quiet'."
+            },
+            {
+                "id": "d",
+                "text": "Removing background noise to improve clarity and ASR accuracy."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Clean audio.",
         "explanation": "Preprocessing step to isolate speech from environment."
     },
@@ -380,22 +380,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Replace the complex pipeline (HMM, GMM, LM) with a single deep neural network."
-            },
-            {
-                "id": "b",
-                "text": "Use two computers."
-            },
-            {
-                "id": "c",
                 "text": "Are very slow."
             },
             {
-                "id": "d",
+                "id": "b",
+                "text": "Replace the complex pipeline (HMM, GMM, LM) with a single deep neural network."
+            },
+            {
+                "id": "c",
                 "text": "Don't use data."
+            },
+            {
+                "id": "d",
+                "text": "Use two computers."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Direct mapping.",
         "explanation": "Examples include CTC (Connectionist Temporal Classification) and Listen-Attend-Spell."
     },
@@ -405,22 +405,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Drinking while speaking."
+                "text": "Being loud at parties."
             },
             {
                 "id": "b",
-                "text": "The ability to focus auditory attention on a single talker among a mixture of conversations and background noises."
+                "text": "Drinking while speaking."
             },
             {
                 "id": "c",
-                "text": "Being loud at parties."
+                "text": "The ability to focus auditory attention on a single talker among a mixture of conversations and background noises."
             },
             {
                 "id": "d",
                 "text": "Forgetting what was said."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Selective hearing.",
         "explanation": "A major challenge for AI systems to replicate human performance in noisy environments."
     },
@@ -430,11 +430,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Mel Scale, which approximates human hearing of pitch transitions."
+                "text": "Pixel scale."
             },
             {
                 "id": "b",
-                "text": "A binary scale."
+                "text": "Mel Scale, which approximates human hearing of pitch transitions."
             },
             {
                 "id": "c",
@@ -442,10 +442,10 @@
             },
             {
                 "id": "d",
-                "text": "Pixel scale."
+                "text": "A binary scale."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Psychoacoustic model.",
         "explanation": "Humans are better at distinguishing small changes in low frequencies than high frequencies."
     },
@@ -455,7 +455,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Twice the highest frequency of interest."
+                "text": "10 times the frequency."
             },
             {
                 "id": "b",
@@ -463,14 +463,14 @@
             },
             {
                 "id": "c",
-                "text": "10 times the frequency."
+                "text": "Infinite rate."
             },
             {
                 "id": "d",
-                "text": "Infinite rate."
+                "text": "Twice the highest frequency of interest."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Double the signal.",
         "explanation": "To capture 20kHz audio (human limit), we need at least 40kHz sampling."
     },
@@ -480,11 +480,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "WAV (uncompressed)."
+                "text": "PDF."
             },
             {
                 "id": "b",
-                "text": "PDF."
+                "text": "TXT."
             },
             {
                 "id": "c",
@@ -492,10 +492,10 @@
             },
             {
                 "id": "d",
-                "text": "TXT."
+                "text": "WAV (uncompressed)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Lossless/Raw.",
         "explanation": "WAV files preserve the raw waveform data needed for analysis."
     },
@@ -505,22 +505,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "The raw vibration produced by the vocal cords before being filtered by the vocal tract."
+                "text": "Whistle."
             },
             {
                 "id": "b",
-                "text": "A type of signal error."
-            },
-            {
-                "id": "c",
                 "text": "Electronic beep."
             },
             {
+                "id": "c",
+                "text": "The raw vibration produced by the vocal cords before being filtered by the vocal tract."
+            },
+            {
                 "id": "d",
-                "text": "Whistle."
+                "text": "A type of signal error."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Source of voice.",
         "explanation": "Fundamental to speech production models."
     },
@@ -563,11 +563,11 @@
             },
             {
                 "id": "c",
-                "text": "Number of words typed."
+                "text": "Spelling check."
             },
             {
                 "id": "d",
-                "text": "Spelling check."
+                "text": "Number of words typed."
             }
         ],
         "correctOptionId": "a",
@@ -584,11 +584,11 @@
             },
             {
                 "id": "b",
-                "text": "A type of headset."
+                "text": "A binary format."
             },
             {
                 "id": "c",
-                "text": "A binary format."
+                "text": "A type of headset."
             },
             {
                 "id": "d",
@@ -605,11 +605,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "A filter that shapes the sound (mouth, throat, nose)."
+                "text": "The lungs."
             },
             {
                 "id": "b",
-                "text": "The lungs."
+                "text": "A filter that shapes the sound (mouth, throat, nose)."
             },
             {
                 "id": "c",
@@ -620,7 +620,7 @@
                 "text": "Volume control."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Shaping the sound.",
         "explanation": "The 'Source-Filter' model describes speech as Glottal vibration (source) through Vocal Tract (filter)."
     },
@@ -630,22 +630,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Transformer / Conformer."
+                "text": "K-Means."
             },
             {
                 "id": "b",
-                "text": "VGG16."
+                "text": "Transformer / Conformer."
             },
             {
                 "id": "c",
-                "text": "K-Means."
+                "text": "VGG16."
             },
             {
                 "id": "d",
                 "text": "Decision Tree."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Latest tech.",
         "explanation": "Conformer combines CNNs (local context) and Transformers (global context) for speech."
     },
@@ -659,15 +659,15 @@
             },
             {
                 "id": "b",
-                "text": "Volume of sound."
+                "text": "A ball game."
             },
             {
                 "id": "c",
-                "text": "Quality of sound."
+                "text": "Volume of sound."
             },
             {
                 "id": "d",
-                "text": "A ball game."
+                "text": "Quality of sound."
             }
         ],
         "correctOptionId": "a",
@@ -684,11 +684,11 @@
             },
             {
                 "id": "b",
-                "text": "Removing noise."
+                "text": "Adding echo."
             },
             {
                 "id": "c",
-                "text": "Adding echo."
+                "text": "Removing noise."
             },
             {
                 "id": "d",
@@ -705,11 +705,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Phonetics is physical; Phonology is the abstract system of sounds in a specific language."
+                "text": "Phonetics is for robots."
             },
             {
                 "id": "b",
-                "text": "Same thing."
+                "text": "Phonetics is physical; Phonology is the abstract system of sounds in a specific language."
             },
             {
                 "id": "c",
@@ -717,10 +717,10 @@
             },
             {
                 "id": "d",
-                "text": "Phonetics is for robots."
+                "text": "Same thing."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "System vs Physicality.",
         "explanation": "Phonology deals with functional units within a language ruleset."
     },
@@ -730,22 +730,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "DeepMind (Google)."
-            },
-            {
-                "id": "b",
-                "text": "Microsoft."
-            },
-            {
-                "id": "c",
                 "text": "Meta."
             },
             {
-                "id": "d",
+                "id": "b",
+                "text": "DeepMind (Google)."
+            },
+            {
+                "id": "c",
                 "text": "IBM."
+            },
+            {
+                "id": "d",
+                "text": "Microsoft."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Neural vocoder.",
         "explanation": "WaveNet significantly improved the realism of TTS systems."
     }

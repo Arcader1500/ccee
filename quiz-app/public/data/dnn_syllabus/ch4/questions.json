@@ -5,7 +5,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Gradients become too large."
+                "text": "Gradients disappear into black hole."
             },
             {
                 "id": "b",
@@ -13,7 +13,7 @@
             },
             {
                 "id": "c",
-                "text": "Gradients disappear into black hole."
+                "text": "Gradients become too large."
             },
             {
                 "id": "d",
@@ -30,22 +30,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Gradients become effectively zero."
-            },
-            {
-                "id": "b",
                 "text": "Gradients excessively accumulate and result in large updates to weights."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Gradients become negative."
+            },
+            {
+                "id": "c",
+                "text": "Gradients become effectively zero."
             },
             {
                 "id": "d",
                 "text": "Gradients oscillate."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Blow up.",
         "explanation": "Large error gradients result in huge weight updates, making the model unstable (NaNs)."
     },
@@ -55,7 +55,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "ReLU activation."
+                "text": "Large learning rate."
             },
             {
                 "id": "b",
@@ -63,11 +63,11 @@
             },
             {
                 "id": "c",
-                "text": "Too much data."
+                "text": "ReLU activation."
             },
             {
                 "id": "d",
-                "text": "Large learning rate."
+                "text": "Too much data."
             }
         ],
         "correctOptionId": "b",
@@ -80,11 +80,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Using Sigmoid everywhere."
+                "text": "Using ReLU (Rectified Linear Unit)."
             },
             {
                 "id": "b",
-                "text": "Using ReLU (Rectified Linear Unit)."
+                "text": "Deleting layers."
             },
             {
                 "id": "c",
@@ -92,10 +92,10 @@
             },
             {
                 "id": "d",
-                "text": "Deleting layers."
+                "text": "Using Sigmoid everywhere."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Non-saturating.",
         "explanation": "ReLU has a gradient of 1 for positive inputs, preventing the gradient from shrinking."
     },
@@ -130,22 +130,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Checking if gradient exists."
-            },
-            {
-                "id": "b",
                 "text": "Comparing analytical gradients (backprop) with numerical gradients to verify implementation."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Visualizing gradient."
+            },
+            {
+                "id": "c",
+                "text": "Checking if gradient exists."
             },
             {
                 "id": "d",
                 "text": "Clipping gradient."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Verification.",
         "explanation": "It helps debug the backpropagation implementation by approximating derivatives numerically."
     },
@@ -155,7 +155,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Normalizing the batch size."
+                "text": "Shuffling data."
             },
             {
                 "id": "b",
@@ -167,7 +167,7 @@
             },
             {
                 "id": "d",
-                "text": "Shuffling data."
+                "text": "Normalizing the batch size."
             }
         ],
         "correctOptionId": "b",
@@ -180,11 +180,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Yes."
+                "text": "No, lower."
             },
             {
                 "id": "b",
-                "text": "No, lower."
+                "text": "Yes."
             },
             {
                 "id": "c",
@@ -195,7 +195,7 @@
                 "text": "Makes training slower."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Stabilizes.",
         "explanation": "Normalization makes the optimization landscape smoother, allowing larger steps."
     },
@@ -205,7 +205,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Output layer only."
+                "text": "Outside the network."
             },
             {
                 "id": "b",
@@ -213,11 +213,11 @@
             },
             {
                 "id": "c",
-                "text": "Input layer only."
+                "text": "Output layer only."
             },
             {
                 "id": "d",
-                "text": "Outside the network."
+                "text": "Input layer only."
             }
         ],
         "correctOptionId": "b",
@@ -230,22 +230,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Shifting gears."
+                "text": "Change in learning rate."
             },
             {
                 "id": "b",
-                "text": "Change in the distribution of input data."
-            },
-            {
-                "id": "c",
                 "text": "Change in model weights."
             },
             {
+                "id": "c",
+                "text": "Change in the distribution of input data."
+            },
+            {
                 "id": "d",
-                "text": "Change in learning rate."
+                "text": "Shifting gears."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Distribution change.",
         "explanation": "Internal Covariate Shift refers to the change in the distribution of network activations due to the change in network parameters during training."
     },
@@ -255,7 +255,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Still reduce loss but slowly/incorrectly."
+                "text": "Work perfectly."
             },
             {
                 "id": "b",
@@ -263,14 +263,14 @@
             },
             {
                 "id": "c",
-                "text": "Crash."
+                "text": "Still reduce loss but slowly/incorrectly."
             },
             {
                 "id": "d",
-                "text": "Work perfectly."
+                "text": "Crash."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Subtle bug.",
         "explanation": "Gradient bugs are often subtle; the loss might go down but the model won't learn properly."
     },
@@ -280,22 +280,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "No, they are calculated from data batches."
-            },
-            {
-                "id": "b",
                 "text": "Yes, treated as weights."
             },
             {
+                "id": "b",
+                "text": "Only variance."
+            },
+            {
                 "id": "c",
-                "text": "Only mean."
+                "text": "No, they are calculated from data batches."
             },
             {
                 "id": "d",
-                "text": "Only variance."
+                "text": "Only mean."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Statistics vs Parameters.",
         "explanation": "Mean and Variance are statistics of the batch. However, *Gamma* (scale) and *Beta* (shift) are learnable parameters."
     },
@@ -309,18 +309,18 @@
             },
             {
                 "id": "b",
-                "text": "Learnable parameters to scale and shift the normalized value."
+                "text": "Learning rates."
             },
             {
                 "id": "c",
-                "text": "Constants."
+                "text": "Learnable parameters to scale and shift the normalized value."
             },
             {
                 "id": "d",
-                "text": "Learning rates."
+                "text": "Constants."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Restore representation.",
         "explanation": "They allow the model to undo the normalization if the optional distribution is not N(0,1)."
     },
@@ -330,22 +330,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Very fast."
-            },
-            {
-                "id": "b",
-                "text": "Computationally expensive/slow."
-            },
-            {
-                "id": "c",
                 "text": "Used in production."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Required for every epoch."
+            },
+            {
+                "id": "c",
+                "text": "Computationally expensive/slow."
+            },
+            {
+                "id": "d",
+                "text": "Very fast."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Double computation.",
         "explanation": "It requires computing the loss twice for every parameter perturbation, so it's very slow."
     },
@@ -355,22 +355,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "It uses batch statistics of test data."
+                "text": "It uses random numbers."
             },
             {
                 "id": "b",
-                "text": "It uses running average (population statistics) collected during training."
+                "text": "It uses batch statistics of test data."
             },
             {
                 "id": "c",
-                "text": "It is disabled."
+                "text": "It uses running average (population statistics) collected during training."
             },
             {
                 "id": "d",
-                "text": "It uses random numbers."
+                "text": "It is disabled."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Running average.",
         "explanation": "At test time, we don't have batches, so we use the moving average mean/variance tracked during training."
     },
@@ -380,22 +380,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Skip connections (shortcuts)."
-            },
-            {
-                "id": "b",
                 "text": "Using Tanh."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Removing layers."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Zero weights."
+            },
+            {
+                "id": "d",
+                "text": "Skip connections (shortcuts)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Highway.",
         "explanation": "Skip connections allow the gradient to flow directly back to earlier layers."
     },
@@ -405,22 +405,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Learning rate too small."
+                "text": "Dropout."
             },
             {
                 "id": "b",
-                "text": "Exploding Gradient."
-            },
-            {
-                "id": "c",
                 "text": "Zero weights."
             },
             {
+                "id": "c",
+                "text": "Exploding Gradient."
+            },
+            {
                 "id": "d",
-                "text": "Dropout."
+                "text": "Learning rate too small."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Not a Number.",
         "explanation": "Exploding gradients usually lead to weights becoming so large they overflow to Infinity or Nan."
     },
@@ -430,7 +430,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Because it's boring."
+                "text": "Because it's accurate."
             },
             {
                 "id": "b",
@@ -438,7 +438,7 @@
             },
             {
                 "id": "c",
-                "text": "Because it's accurate."
+                "text": "Because it's boring."
             },
             {
                 "id": "d",
@@ -463,11 +463,11 @@
             },
             {
                 "id": "c",
-                "text": "Optimal performance."
+                "text": "Sparsity."
             },
             {
                 "id": "d",
-                "text": "Sparsity."
+                "text": "Optimal performance."
             }
         ],
         "correctOptionId": "b",
@@ -480,11 +480,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "ReLU"
+                "text": "Leaky ReLU"
             },
             {
                 "id": "b",
-                "text": "Leaky ReLU"
+                "text": "ReLU"
             },
             {
                 "id": "c",
@@ -505,11 +505,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Gradient Ascent"
+                "text": "Gradient Descent update rule."
             },
             {
                 "id": "b",
-                "text": "Gradient Descent update rule."
+                "text": "Normalization."
             },
             {
                 "id": "c",
@@ -517,10 +517,10 @@
             },
             {
                 "id": "d",
-                "text": "Normalization."
+                "text": "Gradient Ascent"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Descent step.",
         "explanation": "This determines the step size and direction to update weights."
     },
@@ -530,22 +530,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "No."
-            },
-            {
-                "id": "b",
                 "text": "Yes, slightly (adds some noise)."
             },
             {
+                "id": "b",
+                "text": "No."
+            },
+            {
                 "id": "c",
-                "text": "It causes overfitting."
+                "text": "It replaces Dropout completely."
             },
             {
                 "id": "d",
-                "text": "It replaces Dropout completely."
+                "text": "It causes overfitting."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Noise.",
         "explanation": "Because mean/variance are estimated on mini-batches, it adds noise, having a slight regularization effect."
     },
@@ -559,18 +559,18 @@
             },
             {
                 "id": "b",
-                "text": "Small constant to avoid division by zero."
-            },
-            {
-                "id": "c",
                 "text": "Weight."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Bias."
+            },
+            {
+                "id": "d",
+                "text": "Small constant to avoid division by zero."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Stability.",
         "explanation": "We divide by `sqrt(variance + epsilon)` to ensure stability."
     },
@@ -580,11 +580,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Overfitting."
+                "text": "Vanishing/Exploding gradients due to time steps."
             },
             {
                 "id": "b",
-                "text": "Vanishing/Exploding gradients due to time steps."
+                "text": "Fast training."
             },
             {
                 "id": "c",
@@ -592,10 +592,10 @@
             },
             {
                 "id": "d",
-                "text": "Fast training."
+                "text": "Overfitting."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "BPTT.",
         "explanation": "Backpropagation Through Time involves many multiplications, amplifying gradient issues."
     },
@@ -605,22 +605,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Setting gradient to 0."
-            },
-            {
-                "id": "b",
                 "text": "Scaling down the gradient vector if its norm exceeds a threshold."
             },
             {
+                "id": "b",
+                "text": "Changing loss function."
+            },
+            {
                 "id": "c",
-                "text": "Removing layers."
+                "text": "Setting gradient to 0."
             },
             {
                 "id": "d",
-                "text": "Changing loss function."
+                "text": "Removing layers."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Rescale.",
         "explanation": "It preserves the direction but limits the magnitude."
     },
@@ -630,22 +630,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "(f(x+h) - f(x)) / h"
-            },
-            {
-                "id": "b",
-                "text": "(f(x+h) - f(x-h)) / 2h"
-            },
-            {
-                "id": "c",
                 "text": "f(x)"
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "f(x+h)"
+            },
+            {
+                "id": "c",
+                "text": "(f(x+h) - f(x-h)) / 2h"
+            },
+            {
+                "id": "d",
+                "text": "(f(x+h) - f(x)) / h"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Two sided.",
         "explanation": "Two-sided difference is more accurate (O(h^2)) than one-sided difference (O(h))."
     },
@@ -655,11 +655,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Vanishing Gradient."
+                "text": "Overfitting."
             },
             {
                 "id": "b",
-                "text": "Overfitting."
+                "text": "Vanishing Gradient."
             },
             {
                 "id": "c",
@@ -670,7 +670,7 @@
                 "text": "Good model."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Generalization gap.",
         "explanation": "The model is memorizing training data but failing on new data."
     },
@@ -680,22 +680,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "They are full of water."
-            },
-            {
-                "id": "b",
                 "text": "Activations are close to strict boundaries (0 or 1 for sigmoid), where gradients are near zero."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "They are dead."
+            },
+            {
+                "id": "c",
+                "text": "They are full of water."
             },
             {
                 "id": "d",
                 "text": "They are fast."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Flat curve.",
         "explanation": "Saturation kills the gradient flow."
     },
@@ -705,22 +705,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "To make them positive."
+                "text": "No reason."
             },
             {
                 "id": "b",
-                "text": "To ensure loss surface is spherical/symmetric, speeding up convergence."
-            },
-            {
-                "id": "c",
                 "text": "To compress files."
             },
             {
+                "id": "c",
+                "text": "To ensure loss surface is spherical/symmetric, speeding up convergence."
+            },
+            {
                 "id": "d",
-                "text": "No reason."
+                "text": "To make them positive."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Sphere vs Ellipse.",
         "explanation": "Elongated loss surfaces (ellipses) are harder for Gradient Descent to traverse."
     },
@@ -734,18 +734,18 @@
             },
             {
                 "id": "b",
-                "text": "When weights update such that neuron input is always negative."
+                "text": "Both A and B."
             },
             {
                 "id": "c",
-                "text": "Both A and B."
+                "text": "When weights update such that neuron input is always negative."
             },
             {
                 "id": "d",
                 "text": "Never."
             }
         ],
-        "correctOptionId": "c",
+        "correctOptionId": "b",
         "hint": "Large updates.",
         "explanation": "A large gradient step can knock weights into a state where the neuron never activates again."
     }

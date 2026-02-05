@@ -5,22 +5,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Branch of AI that helps computers understand, interpret and manipulate human language."
-            },
-            {
-                "id": "b",
                 "text": "A way to talk to machines using binary."
             },
             {
+                "id": "b",
+                "text": "Branch of AI that helps computers understand, interpret and manipulate human language."
+            },
+            {
                 "id": "c",
-                "text": "Writing code in English."
+                "text": "A type of printer."
             },
             {
                 "id": "d",
-                "text": "A type of printer."
+                "text": "Writing code in English."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Interaction between computers and humans.",
         "explanation": "NLP bridges the gap between human communication and computer understanding."
     },
@@ -34,11 +34,11 @@
             },
             {
                 "id": "b",
-                "text": "Converting text to binary."
+                "text": "Encrypting text."
             },
             {
                 "id": "c",
-                "text": "Encrypting text."
+                "text": "Converting text to binary."
             },
             {
                 "id": "d",
@@ -55,22 +55,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Stemming is faster but less accurate; Lemmatization uses dictionary-based approach."
+                "text": "Stemming is only for English."
             },
             {
                 "id": "b",
-                "text": "Lemmatization is for robots; Stemming is for humans."
+                "text": "Stemming is faster but less accurate; Lemmatization uses dictionary-based approach."
             },
             {
                 "id": "c",
-                "text": "There is no difference."
+                "text": "Lemmatization is for robots; Stemming is for humans."
             },
             {
                 "id": "d",
-                "text": "Stemming is only for English."
+                "text": "There is no difference."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Reducing to root form.",
         "explanation": "Stemming chops off suffixes (e.g., 'studies' -> 'studi'), while Lemmatization returns the valid root word ('studies' -> 'study')."
     },
@@ -80,11 +80,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Part of Speech Tagging."
+                "text": "Point of Sale Tagging."
             },
             {
                 "id": "b",
-                "text": "Point of Sale Tagging."
+                "text": "Post Office Software."
             },
             {
                 "id": "c",
@@ -92,10 +92,10 @@
             },
             {
                 "id": "d",
-                "text": "Post Office Software."
+                "text": "Part of Speech Tagging."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Nouns, Verbs, etc.",
         "explanation": "The process of marking up a word in a text as corresponding to a particular part of speech."
     },
@@ -105,22 +105,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Identifying and categorizing key information (names, places, dates) in text."
-            },
-            {
-                "id": "b",
-                "text": "Recognizing faces."
-            },
-            {
-                "id": "c",
                 "text": "Sorting emails by subject."
             },
             {
-                "id": "d",
+                "id": "b",
+                "text": "Identifying and categorizing key information (names, places, dates) in text."
+            },
+            {
+                "id": "c",
                 "text": "Checking for spelling."
+            },
+            {
+                "id": "d",
+                "text": "Recognizing faces."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Proper nouns detection.",
         "explanation": "Extracts entities like Google (Org), London (GPE), or 2024 (Date)."
     },
@@ -130,22 +130,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Phonology"
+                "text": "Semantics"
             },
             {
                 "id": "b",
-                "text": "Morphology"
-            },
-            {
-                "id": "c",
                 "text": "Syntax"
             },
             {
+                "id": "c",
+                "text": "Phonology"
+            },
+            {
                 "id": "d",
-                "text": "Semantics"
+                "text": "Morphology"
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Sound system.",
         "explanation": "Phonology studies the system of contrastive relationships among the speech sounds."
     },
@@ -155,22 +155,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Phonology"
-            },
-            {
-                "id": "b",
-                "text": "Morphology"
-            },
-            {
-                "id": "c",
                 "text": "Syntax"
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Semantics"
+            },
+            {
+                "id": "c",
+                "text": "Morphology"
+            },
+            {
+                "id": "d",
+                "text": "Phonology"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Morphemes.",
         "explanation": "Morphology looks at how words are formed from smaller meaningful units (morphemes)."
     },
@@ -180,11 +180,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Phonology"
+                "text": "Morphology"
             },
             {
                 "id": "b",
-                "text": "Morphology"
+                "text": "Phonology"
             },
             {
                 "id": "c",
@@ -209,11 +209,11 @@
             },
             {
                 "id": "b",
-                "text": "Morphology"
+                "text": "Syntax"
             },
             {
                 "id": "c",
-                "text": "Syntax"
+                "text": "Morphology"
             },
             {
                 "id": "d",
@@ -230,22 +230,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Commonly used words (like 'is', 'the', 'at') that are often removed during preprocessing."
+                "text": "Punctuation marks."
             },
             {
                 "id": "b",
-                "text": "Words that stop the program."
+                "text": "Commonly used words (like 'is', 'the', 'at') that are often removed during preprocessing."
             },
             {
                 "id": "c",
-                "text": "Punctuation marks."
+                "text": "Words that stop the program."
             },
             {
                 "id": "d",
                 "text": "Profanity."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Frequent, low-value words.",
         "explanation": "Removing them reduces noise and training data volume."
     },
@@ -259,15 +259,15 @@
             },
             {
                 "id": "b",
-                "text": "Grammar rules."
+                "text": "Dictionary."
             },
             {
                 "id": "c",
-                "text": "Computer code."
+                "text": "Grammar rules."
             },
             {
                 "id": "d",
-                "text": "Dictionary."
+                "text": "Computer code."
             }
         ],
         "correctOptionId": "a",
@@ -284,7 +284,7 @@
             },
             {
                 "id": "b",
-                "text": "Morpheme"
+                "text": "Sentence"
             },
             {
                 "id": "c",
@@ -292,10 +292,10 @@
             },
             {
                 "id": "d",
-                "text": "Sentence"
+                "text": "Morpheme"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Word part.",
         "explanation": "A morpheme is the smallest meaningful unit (e.g., 'un-' or '-ed')."
     },
@@ -330,22 +330,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "A biological term."
+                "text": "A dead language."
             },
             {
                 "id": "b",
-                "text": "A large and structured set of texts used for linguistic analysis and training."
+                "text": "A biological term."
             },
             {
                 "id": "c",
-                "text": "A single book."
+                "text": "A large and structured set of texts used for linguistic analysis and training."
             },
             {
                 "id": "d",
-                "text": "A dead language."
+                "text": "A single book."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Dataset.",
         "explanation": "Plural is Corpora. Examples: Brown corpus, Wikipedia dump."
     },
@@ -355,7 +355,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "For complex pattern matching and text extraction."
+                "text": "To hear audio."
             },
             {
                 "id": "b",
@@ -363,14 +363,14 @@
             },
             {
                 "id": "c",
-                "text": "To translate languages."
+                "text": "For complex pattern matching and text extraction."
             },
             {
                 "id": "d",
-                "text": "To hear audio."
+                "text": "To translate languages."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Pattern matching.",
         "explanation": "Regex is perfect for finding email addresses, phone numbers, or specific token patterns."
     },
@@ -388,11 +388,11 @@
             },
             {
                 "id": "c",
-                "text": "Typing errors."
+                "text": "Many people talking."
             },
             {
                 "id": "d",
-                "text": "Many people talking."
+                "text": "Typing errors."
             }
         ],
         "correctOptionId": "b",
@@ -405,15 +405,15 @@
         "options": [
             {
                 "id": "a",
-                "text": "NLTK"
-            },
-            {
-                "id": "b",
                 "text": "SpaCy"
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Hugging Face Transformers"
+            },
+            {
+                "id": "c",
+                "text": "NLTK"
             },
             {
                 "id": "d",
@@ -430,11 +430,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "A literal bag."
+                "text": "An encrypted text."
             },
             {
                 "id": "b",
-                "text": "A simplifying representation used in NLP where text is represented as the multiset of its words, disregarding grammar and order."
+                "text": "A literal bag."
             },
             {
                 "id": "c",
@@ -442,10 +442,10 @@
             },
             {
                 "id": "d",
-                "text": "An encrypted text."
+                "text": "A simplifying representation used in NLP where text is represented as the multiset of its words, disregarding grammar and order."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Unordered words.",
         "explanation": "BoW only tracks word frequencies."
     },
@@ -459,15 +459,15 @@
             },
             {
                 "id": "b",
-                "text": "Counting words."
+                "text": "Translating."
             },
             {
                 "id": "c",
-                "text": "Summarizing text."
+                "text": "Counting words."
             },
             {
                 "id": "d",
-                "text": "Translating."
+                "text": "Summarizing text."
             }
         ],
         "correctOptionId": "a",
@@ -480,22 +480,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Lexical ambiguity."
-            },
-            {
-                "id": "b",
                 "text": "Syntactic (structural) ambiguity."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Speech error."
+            },
+            {
+                "id": "c",
+                "text": "Lexical ambiguity."
             },
             {
                 "id": "d",
                 "text": "Spelling mistake."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Who has the telescope?",
         "explanation": "The sentence structure allows two meanings (He used telescope OR boy had it)."
     },
@@ -505,7 +505,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Lexical ambiguity."
+                "text": "Grammar error."
             },
             {
                 "id": "b",
@@ -513,14 +513,14 @@
             },
             {
                 "id": "c",
-                "text": "Grammar error."
+                "text": "Logic error."
             },
             {
                 "id": "d",
-                "text": "Logic error."
+                "text": "Lexical ambiguity."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Word meaning.",
         "explanation": "Lexical ambiguity occurs when a single word has multiple meanings (Homonymy/Polysemy)."
     },
@@ -530,22 +530,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Process of identifying which sense of a word is used in a sentence."
+                "text": "Counting words."
             },
             {
                 "id": "b",
-                "text": "Finding typos."
+                "text": "Process of identifying which sense of a word is used in a sentence."
             },
             {
                 "id": "c",
-                "text": "Counting words."
+                "text": "Finding typos."
             },
             {
                 "id": "d",
                 "text": "Deleting words."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Deciding meaning.",
         "explanation": "WSD resolves lexical ambiguity based on context."
     },
@@ -555,22 +555,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "PERSON"
-            },
-            {
-                "id": "b",
-                "text": "ORG (Organization)"
-            },
-            {
-                "id": "c",
                 "text": "LOC (Location)"
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "All of the above"
+            },
+            {
+                "id": "c",
+                "text": "PERSON"
+            },
+            {
+                "id": "d",
+                "text": "ORG (Organization)"
             }
         ],
-        "correctOptionId": "d",
+        "correctOptionId": "b",
         "hint": "Entity categories.",
         "explanation": "Standard models look for these specific categories."
     },
@@ -580,7 +580,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Future."
+                "text": "Stock market."
             },
             {
                 "id": "b",
@@ -588,11 +588,11 @@
             },
             {
                 "id": "c",
-                "text": "Weather."
+                "text": "Future."
             },
             {
                 "id": "d",
-                "text": "Stock market."
+                "text": "Weather."
             }
         ],
         "correctOptionId": "b",
@@ -605,22 +605,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Noun"
+                "text": "Adverb"
             },
             {
                 "id": "b",
-                "text": "Verb"
-            },
-            {
-                "id": "c",
                 "text": "Adjective"
             },
             {
+                "id": "c",
+                "text": "Verb"
+            },
+            {
                 "id": "d",
-                "text": "Adverb"
+                "text": "Noun"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Action word.",
         "explanation": "Here, 'book' is used as an action (verb)."
     },
@@ -630,22 +630,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Determining the emotional tone behind a piece of text (positive, negative, neutral)."
-            },
-            {
-                "id": "b",
-                "text": "Detecting sarcasm only."
-            },
-            {
-                "id": "c",
                 "text": "Writing poetry."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Text summaries."
+            },
+            {
+                "id": "c",
+                "text": "Determining the emotional tone behind a piece of text (positive, negative, neutral)."
+            },
+            {
+                "id": "d",
+                "text": "Detecting sarcasm only."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Opinion mining.",
         "explanation": "Widely used for customer feedback and social media monitoring."
     },
@@ -655,11 +655,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Finding pronouns' antecedents (e.g., 'John lost his keys. He found them.' -> He = John)."
+                "text": "Translating words."
             },
             {
                 "id": "b",
-                "text": "Translating words."
+                "text": "Summarizing."
             },
             {
                 "id": "c",
@@ -667,10 +667,10 @@
             },
             {
                 "id": "d",
-                "text": "Summarizing."
+                "text": "Finding pronouns' antecedents (e.g., 'John lost his keys. He found them.' -> He = John)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Pronoun tracking.",
         "explanation": "Crucial for understanding narrative and long-form text."
     },
@@ -680,22 +680,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "The frequency of any word is inversely proportional to its rank in the frequency table."
-            },
-            {
-                "id": "b",
                 "text": "Longer words are more common."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "All words appear equally."
+            },
+            {
+                "id": "c",
+                "text": "The frequency of any word is inversely proportional to its rank in the frequency table."
             },
             {
                 "id": "d",
                 "text": "Language is random."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Word distributions.",
         "explanation": "A few words ('the', 'of') appear very often, but most words are rare."
     },
@@ -705,7 +705,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Term Frequency-Inverse Document Frequency."
+                "text": "True/False Identification."
             },
             {
                 "id": "b",
@@ -717,10 +717,10 @@
             },
             {
                 "id": "d",
-                "text": "True/False Identification."
+                "text": "Term Frequency-Inverse Document Frequency."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Weighting words.",
         "explanation": "It helps determine how important a word is to a document relative to a corpus."
     },
@@ -730,22 +730,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "People attributing human emotions to programs using simple pattern matching."
-            },
-            {
-                "id": "b",
                 "text": "Fast typing."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Bot detection."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Speech recognition."
+            },
+            {
+                "id": "d",
+                "text": "People attributing human emotions to programs using simple pattern matching."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Anthropomorphism.",
         "explanation": "Based on the 1960s chatbot ELIZA which pretended to be a therapist."
     }

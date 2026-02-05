@@ -5,22 +5,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Analyzing words for meaning."
-            },
-            {
-                "id": "b",
                 "text": "Analyzing a string of symbols (words) to determine its grammatical structure (tree)."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Translating words."
+            },
+            {
+                "id": "c",
+                "text": "Analyzing words for meaning."
             },
             {
                 "id": "d",
                 "text": "Converting to binary."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Parse tree.",
         "explanation": "It builds a structure (usually a tree) showing how words relate grammatically."
     },
@@ -30,11 +30,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "A weight measurement."
+                "text": "Encoded file."
             },
             {
                 "id": "b",
-                "text": "A contiguous sequence of n items (words, characters) from a given sample of text."
+                "text": "A weight measurement."
             },
             {
                 "id": "c",
@@ -42,10 +42,10 @@
             },
             {
                 "id": "d",
-                "text": "Encoded file."
+                "text": "A contiguous sequence of n items (words, characters) from a given sample of text."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Sequence of items.",
         "explanation": "N=1 is unigram, N=2 is bigram, N=3 is trigram."
     },
@@ -55,22 +55,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Everything is connected."
-            },
-            {
-                "id": "b",
                 "text": "The next state depends only on the current state (memoryless)."
             },
             {
+                "id": "b",
+                "text": "States are random."
+            },
+            {
                 "id": "c",
-                "text": "History matters more than present."
+                "text": "Everything is connected."
             },
             {
                 "id": "d",
-                "text": "States are random."
+                "text": "History matters more than present."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Markov property.",
         "explanation": "Used in N-gram language models and Hidden Markov Models (HMM)."
     },
@@ -88,11 +88,11 @@
             },
             {
                 "id": "c",
-                "text": "Deleting stop words."
+                "text": "Stemming."
             },
             {
                 "id": "d",
-                "text": "Stemming."
+                "text": "Deleting stop words."
             }
         ],
         "correctOptionId": "b",
@@ -109,15 +109,15 @@
             },
             {
                 "id": "b",
-                "text": "Downloading files."
-            },
-            {
-                "id": "c",
                 "text": "Printing reports."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Searching Google."
+            },
+            {
+                "id": "d",
+                "text": "Downloading files."
             }
         ],
         "correctOptionId": "a",
@@ -130,22 +130,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Count('The dog') / Count('The')"
-            },
-            {
-                "id": "b",
                 "text": "Count('The') / Count('dog')"
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "1 / total words."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "0"
+            },
+            {
+                "id": "d",
+                "text": "Count('The dog') / Count('The')"
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Conditional probability.",
         "explanation": "Calculated by frequency of the pair divided by frequency of the first word."
     },
@@ -155,7 +155,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Making text pretty."
+                "text": "A type of filter."
             },
             {
                 "id": "b",
@@ -163,11 +163,11 @@
             },
             {
                 "id": "c",
-                "text": "Deleting rare words."
+                "text": "Making text pretty."
             },
             {
                 "id": "d",
-                "text": "A type of filter."
+                "text": "Deleting rare words."
             }
         ],
         "correctOptionId": "b",
@@ -180,22 +180,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Speech recognition and POS tagging."
+                "text": "Sorting lists."
             },
             {
                 "id": "b",
-                "text": "Image generation."
+                "text": "Speech recognition and POS tagging."
             },
             {
                 "id": "c",
-                "text": "Sorting lists."
+                "text": "Image generation."
             },
             {
                 "id": "d",
                 "text": "Deleting cache."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Sequence labeling.",
         "explanation": "HMMs model sequences of observed data with hidden underlying states."
     },
@@ -205,11 +205,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Listing libraries."
+                "text": "Parsing that focuses on binary relations between words (heads and dependents)."
             },
             {
                 "id": "b",
-                "text": "Parsing that focuses on binary relations between words (heads and dependents)."
+                "text": "Searching web."
             },
             {
                 "id": "c",
@@ -217,10 +217,10 @@
             },
             {
                 "id": "d",
-                "text": "Searching web."
+                "text": "Listing libraries."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Word-to-word links.",
         "explanation": "Shows how words depend on each other (e.g., which adjective modifies which noun)."
     },
@@ -230,7 +230,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Grammar with no rules."
+                "text": "Random words."
             },
             {
                 "id": "b",
@@ -238,11 +238,11 @@
             },
             {
                 "id": "c",
-                "text": "Random words."
+                "text": "English only."
             },
             {
                 "id": "d",
-                "text": "English only."
+                "text": "Grammar with no rules."
             }
         ],
         "correctOptionId": "b",
@@ -259,7 +259,7 @@
             },
             {
                 "id": "b",
-                "text": "Train the model weights."
+                "text": "Sort words."
             },
             {
                 "id": "c",
@@ -267,7 +267,7 @@
             },
             {
                 "id": "d",
-                "text": "Sort words."
+                "text": "Train the model weights."
             }
         ],
         "correctOptionId": "a",
@@ -280,22 +280,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Assigning predefined categories (labels) to text documents."
+                "text": "Counting characters."
             },
             {
                 "id": "b",
-                "text": "Writing essays."
+                "text": "Assigning predefined categories (labels) to text documents."
             },
             {
                 "id": "c",
-                "text": "Counting characters."
+                "text": "Writing essays."
             },
             {
                 "id": "d",
                 "text": "Finding typos."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Labeling text.",
         "explanation": "Examples: Spam detection, Sentiment analysis, Topic tagging."
     },
@@ -309,11 +309,11 @@
             },
             {
                 "id": "b",
-                "text": "Uses neural nets."
+                "text": "Randomly picks labels."
             },
             {
                 "id": "c",
-                "text": "Randomly picks labels."
+                "text": "Uses neural nets."
             },
             {
                 "id": "d",
@@ -330,7 +330,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "A linear classifier that finds the hyperplane maximizing the margin between classes."
+                "text": "Typing tool."
             },
             {
                 "id": "b",
@@ -338,14 +338,14 @@
             },
             {
                 "id": "c",
-                "text": "Typing tool."
+                "text": "A linear classifier that finds the hyperplane maximizing the margin between classes."
             },
             {
                 "id": "d",
                 "text": "Database engine."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Maximum margin.",
         "explanation": "Very powerful for high-dimensional text data before Deep Learning."
     },
@@ -359,15 +359,15 @@
             },
             {
                 "id": "b",
-                "text": "Using rules."
+                "text": "Counting words."
             },
             {
                 "id": "c",
-                "text": "Sorting alphabetically."
+                "text": "Using rules."
             },
             {
                 "id": "d",
-                "text": "Counting words."
+                "text": "Sorting alphabetically."
             }
         ],
         "correctOptionId": "a",
@@ -380,22 +380,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Searching for information in a document collection (e.g., Google Search)."
-            },
-            {
-                "id": "b",
-                "text": "Printing files."
-            },
-            {
-                "id": "c",
                 "text": "Writing code."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Deleting spam."
+            },
+            {
+                "id": "c",
+                "text": "Searching for information in a document collection (e.g., Google Search)."
+            },
+            {
+                "id": "d",
+                "text": "Printing files."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Search engines.",
         "explanation": "NLP is often used to enhance IR systems."
     },
@@ -405,7 +405,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "TP / (TP + FP) -- Accuracy of positive predictions."
+                "text": "Speed."
             },
             {
                 "id": "b",
@@ -417,10 +417,10 @@
             },
             {
                 "id": "d",
-                "text": "Speed."
+                "text": "TP / (TP + FP) -- Accuracy of positive predictions."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Quality of positive labels.",
         "explanation": "Percentage of items identified as positive that are actually positive."
     },
@@ -430,22 +430,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "TP / (TP + FN) -- Ability to find all relevant cases."
-            },
-            {
-                "id": "b",
                 "text": "TP / (TP + FP)."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Memory capacity."
+            },
+            {
+                "id": "c",
+                "text": "TP / (TP + FN) -- Ability to find all relevant cases."
             },
             {
                 "id": "d",
                 "text": "Total errors."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Finding all positives.",
         "explanation": "Proportion of actual positives that were correctly identified."
     },
@@ -455,22 +455,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Harmonic mean of Precision and Recall."
+                "text": "Error count."
             },
             {
                 "id": "b",
-                "text": "Average of all scores."
-            },
-            {
-                "id": "c",
                 "text": "First place score."
             },
             {
+                "id": "c",
+                "text": "Average of all scores."
+            },
+            {
                 "id": "d",
-                "text": "Error count."
+                "text": "Harmonic mean of Precision and Recall."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Balanced metric.",
         "explanation": "Useful when classes are imbalanced; combines precision and recall into one number."
     },
@@ -480,22 +480,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Too many words."
-            },
-            {
-                "id": "b",
-                "text": "Many possible N-grams never appear in the training data, leading to zero probabilities."
-            },
-            {
-                "id": "c",
                 "text": "Data is dirty."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Files are small."
+            },
+            {
+                "id": "c",
+                "text": "Too many words."
+            },
+            {
+                "id": "d",
+                "text": "Many possible N-grams never appear in the training data, leading to zero probabilities."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Unseen words problem.",
         "explanation": "Solved by smoothing or back-off models."
     },
@@ -513,11 +513,11 @@
             },
             {
                 "id": "c",
-                "text": "Deleting names."
+                "text": "Finding cousins."
             },
             {
                 "id": "d",
-                "text": "Finding cousins."
+                "text": "Deleting names."
             }
         ],
         "correctOptionId": "a",
@@ -534,7 +534,7 @@
             },
             {
                 "id": "b",
-                "text": "Parsing for meaning."
+                "text": "Linking words directly."
             },
             {
                 "id": "c",
@@ -542,7 +542,7 @@
             },
             {
                 "id": "d",
-                "text": "Linking words directly."
+                "text": "Parsing for meaning."
             }
         ],
         "correctOptionId": "a",
@@ -555,7 +555,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Unsupervised technique to discover abstract 'topics' in a collection of documents (e.g., LDA)."
+                "text": "Searching by keyword."
             },
             {
                 "id": "b",
@@ -563,14 +563,14 @@
             },
             {
                 "id": "c",
-                "text": "Searching by keyword."
+                "text": "Unsupervised technique to discover abstract 'topics' in a collection of documents (e.g., LDA)."
             },
             {
                 "id": "d",
                 "text": "Summarizing."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Finding hidden themes.",
         "explanation": "Groups documents by the probability of words appearing together."
     },
@@ -580,22 +580,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Word frequency."
-            },
-            {
-                "id": "b",
                 "text": "Word order and grammar."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Word total count."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Vocabulary."
+            },
+            {
+                "id": "d",
+                "text": "Word frequency."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Scrambled words.",
         "explanation": "Treats 'The dog bit the man' and 'The man bit the dog' identically."
     },
@@ -605,11 +605,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Previous 3 words."
+                "text": "Previous 2 words."
             },
             {
                 "id": "b",
-                "text": "Previous 2 words."
+                "text": "The whole corpus."
             },
             {
                 "id": "c",
@@ -617,10 +617,10 @@
             },
             {
                 "id": "d",
-                "text": "The whole corpus."
+                "text": "Previous 3 words."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Total size N=3.",
         "explanation": "Trigram [w1, w2, w3] uses P(w3 | w1, w2)."
     },
@@ -630,11 +630,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "P(word | state) -- Probability of seeing a word given a hidden state."
+                "text": "P(state | state)."
             },
             {
                 "id": "b",
-                "text": "P(state | state)."
+                "text": "0"
             },
             {
                 "id": "c",
@@ -642,10 +642,10 @@
             },
             {
                 "id": "d",
-                "text": "0"
+                "text": "P(word | state) -- Probability of seeing a word given a hidden state."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Observable out of hidden.",
         "explanation": "Determines which word is likely produced by a tag like 'VERB'."
     },
@@ -655,22 +655,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "It ensures the result is a real word."
-            },
-            {
-                "id": "b",
                 "text": "It is faster."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "It uses less RAM."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "No reason."
+            },
+            {
+                "id": "d",
+                "text": "It ensures the result is a real word."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Accuracy vs Speed.",
         "explanation": "Stemming might result in 'nonsense' strings (stems), but lemmata are valid dictionary entries."
     },
@@ -680,22 +680,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Structural and Lexical (Time can be verb or noun)."
-            },
-            {
-                "id": "b",
                 "text": "Just spelling."
             },
             {
+                "id": "b",
+                "text": "Structural and Lexical (Time can be verb or noun)."
+            },
+            {
                 "id": "c",
-                "text": "Phonology error."
+                "text": "None."
             },
             {
                 "id": "d",
-                "text": "None."
+                "text": "Phonology error."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Multiple parse trees.",
         "explanation": "Can be interpreted as a fact about time, or a command to time 'flies' that look like an arrow."
     },
@@ -713,11 +713,11 @@
             },
             {
                 "id": "c",
-                "text": "Finding neighbors in a city."
+                "text": "A type of sorting."
             },
             {
                 "id": "d",
-                "text": "A type of sorting."
+                "text": "Finding neighbors in a city."
             }
         ],
         "correctOptionId": "a",
@@ -730,11 +730,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Accuracy (percentage correctly tagged)."
+                "text": "Length of sentences."
             },
             {
                 "id": "b",
-                "text": "Total words count."
+                "text": "Accuracy (percentage correctly tagged)."
             },
             {
                 "id": "c",
@@ -742,10 +742,10 @@
             },
             {
                 "id": "d",
-                "text": "Length of sentences."
+                "text": "Total words count."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Correct labels / Total.",
         "explanation": "Standard metric for sequence labeling tasks where classes are mostly balanced."
     }

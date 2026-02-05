@@ -5,22 +5,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Giving computers the ability to see and understand digital images and videos."
-            },
-            {
-                "id": "b",
-                "text": "Improving monitor resolution."
-            },
-            {
-                "id": "c",
                 "text": "Taking photos."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Repairing cameras."
+            },
+            {
+                "id": "c",
+                "text": "Giving computers the ability to see and understand digital images and videos."
+            },
+            {
+                "id": "d",
+                "text": "Improving monitor resolution."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Understand visual world.",
         "explanation": "CV aims to extract high-level understanding from raw pixels."
     },
@@ -34,7 +34,7 @@
             },
             {
                 "id": "b",
-                "text": "A single list."
+                "text": "Graph."
             },
             {
                 "id": "c",
@@ -42,7 +42,7 @@
             },
             {
                 "id": "d",
-                "text": "Graph."
+                "text": "A single list."
             }
         ],
         "correctOptionId": "a",
@@ -80,11 +80,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Reducing 3 channels (RGB) to 1 (intensity), representing brightness only."
+                "text": "Making an image black."
             },
             {
                 "id": "b",
-                "text": "Making an image black."
+                "text": "Reducing 3 channels (RGB) to 1 (intensity), representing brightness only."
             },
             {
                 "id": "c",
@@ -95,7 +95,7 @@
                 "text": "Deleting the image."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Black and white.",
         "explanation": "Calculated often as a weighted average of R, G, and B. (e.g. 0.299R + 0.587G + 0.114B)."
     },
@@ -105,22 +105,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Identifying points in an image where brightness changes sharply."
+                "text": "Muting audio."
             },
             {
                 "id": "b",
-                "text": "Drawing a box around image."
-            },
-            {
-                "id": "c",
                 "text": "Cropping the borders."
             },
             {
+                "id": "c",
+                "text": "Identifying points in an image where brightness changes sharply."
+            },
+            {
                 "id": "d",
-                "text": "Muting audio."
+                "text": "Drawing a box around image."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Boundary detection.",
         "explanation": "Edges often correspond to object boundaries or changes in depth."
     },
@@ -130,22 +130,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Canny Edge Detector."
-            },
-            {
-                "id": "b",
                 "text": "Bubble Sort."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "PageRank."
+            },
+            {
+                "id": "c",
+                "text": "Canny Edge Detector."
             },
             {
                 "id": "d",
                 "text": "TF-IDF."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Multi-stage approach.",
         "explanation": "Canny edge detection uses noise reduction, gradient calculation, non-maximum suppression, and hysteresis thresholding."
     },
@@ -159,11 +159,11 @@
             },
             {
                 "id": "b",
-                "text": "Cutting image into pieces."
+                "text": "Renaming images."
             },
             {
                 "id": "c",
-                "text": "Renaming images."
+                "text": "Cutting image into pieces."
             },
             {
                 "id": "d",
@@ -180,22 +180,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "A small matrix used for blurring, sharpening, or edge detection via convolution."
-            },
-            {
-                "id": "b",
                 "text": "The computer CPU."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "A type of lens."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Image metadata."
+            },
+            {
+                "id": "d",
+                "text": "A small matrix used for blurring, sharpening, or edge detection via convolution."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Convolving matrix.",
         "explanation": "Sliding a kernel over an image performs operations like Gaussian Blur."
     },
@@ -205,22 +205,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "To reduce noise and detail."
-            },
-            {
-                "id": "b",
-                "text": "To find edges."
-            },
-            {
-                "id": "c",
                 "text": "To make image larger."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "To change color."
+            },
+            {
+                "id": "c",
+                "text": "To reduce noise and detail."
+            },
+            {
+                "id": "d",
+                "text": "To find edges."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Noise reduction.",
         "explanation": "Commonly done using 'Gaussian Blur' or 'Median Blur'."
     },
@@ -230,7 +230,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Converting image to pure black (0) and white (255) based on a threshold."
+                "text": "Adding noise."
             },
             {
                 "id": "b",
@@ -238,14 +238,14 @@
             },
             {
                 "id": "c",
-                "text": "Resizing."
+                "text": "Converting image to pure black (0) and white (255) based on a threshold."
             },
             {
                 "id": "d",
-                "text": "Adding noise."
+                "text": "Resizing."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "0 or 255.",
         "explanation": "Useful for document scanning or separating foreground from background."
     },
@@ -255,22 +255,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Technique to adjust image contrast by spreading out pixel intensities."
-            },
-            {
-                "id": "b",
-                "text": "Counting colors."
-            },
-            {
-                "id": "c",
                 "text": "Drawing a graph."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Deleting data."
+            },
+            {
+                "id": "c",
+                "text": "Technique to adjust image contrast by spreading out pixel intensities."
+            },
+            {
+                "id": "d",
+                "text": "Counting colors."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Contrast enhancement.",
         "explanation": "Improves visibility in very dark or very bright images."
     },
@@ -305,11 +305,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Resizing an image."
+                "text": "Adding brightness."
             },
             {
                 "id": "b",
-                "text": "Measuring weight."
+                "text": "Resizing an image."
             },
             {
                 "id": "c",
@@ -317,10 +317,10 @@
             },
             {
                 "id": "d",
-                "text": "Adding brightness."
+                "text": "Measuring weight."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Resize.",
         "explanation": "Changing height and width of image."
     },
@@ -330,22 +330,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Estimating pixel values at non-integer coordinates when resizing or rotating."
-            },
-            {
-                "id": "b",
-                "text": "Analyzing the image."
-            },
-            {
-                "id": "c",
                 "text": "Deleting data."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Adding text."
+            },
+            {
+                "id": "c",
+                "text": "Analyzing the image."
+            },
+            {
+                "id": "d",
+                "text": "Estimating pixel values at non-integer coordinates when resizing or rotating."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Guessing missing pixels.",
         "explanation": "Common methods: Nearest Neighbor, Bilinear, Bicubic."
     },
@@ -355,22 +355,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Smallest controllable element of an image (Picture Element)."
+                "text": "The entire image."
             },
             {
                 "id": "b",
-                "text": "A unit of weight."
+                "text": "Smallest controllable element of an image (Picture Element)."
             },
             {
                 "id": "c",
-                "text": "A physical sensor."
+                "text": "A unit of weight."
             },
             {
                 "id": "d",
-                "text": "The entire image."
+                "text": "A physical sensor."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Smallest unit.",
         "explanation": "Pixel value represents intensity (0-255 in 8-bit images)."
     },
@@ -380,22 +380,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Identifying distinguishing characteristics like corners, blobs, or edges."
+                "text": "Resizing."
             },
             {
                 "id": "b",
-                "text": "Deleting objects."
+                "text": "Identifying distinguishing characteristics like corners, blobs, or edges."
             },
             {
                 "id": "c",
-                "text": "Resizing."
+                "text": "Deleting objects."
             },
             {
                 "id": "d",
                 "text": "Saving files."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Interest points.",
         "explanation": "Before deep learning, features were manually hand-crafted (e.g., SIFT, SURF)."
     },
@@ -405,22 +405,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Finding unique, robust points like corners that can be tracked across images."
-            },
-            {
-                "id": "b",
-                "text": "Clicking on image."
-            },
-            {
-                "id": "c",
                 "text": "Reading text."
             },
             {
-                "id": "d",
+                "id": "b",
+                "text": "Finding unique, robust points like corners that can be tracked across images."
+            },
+            {
+                "id": "c",
                 "text": "Image cropping."
+            },
+            {
+                "id": "d",
+                "text": "Clicking on image."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Corner detection.",
         "explanation": "Harris Corner Detector is a classic example."
     },
@@ -438,11 +438,11 @@
             },
             {
                 "id": "c",
-                "text": "Video editing."
+                "text": "Text recognition."
             },
             {
                 "id": "d",
-                "text": "Text recognition."
+                "text": "Video editing."
             }
         ],
         "correctOptionId": "a",
@@ -459,15 +459,15 @@
             },
             {
                 "id": "b",
-                "text": "A type of pig."
+                "text": "Memory unit."
             },
             {
                 "id": "c",
-                "text": "Speed of camera."
+                "text": "A type of pig."
             },
             {
                 "id": "d",
-                "text": "Memory unit."
+                "text": "Speed of camera."
             }
         ],
         "correctOptionId": "a",
@@ -480,11 +480,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Determining the category or label of an entire image (e.g., 'Dog')."
+                "text": "Finding where the dog is."
             },
             {
                 "id": "b",
-                "text": "Finding where the dog is."
+                "text": "Determining the category or label of an entire image (e.g., 'Dog')."
             },
             {
                 "id": "c",
@@ -495,7 +495,7 @@
                 "text": "Counting dogs."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Image-level label.",
         "explanation": "The model answers 'What is in the image?'."
     },
@@ -505,22 +505,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Open-source Computer Vision library (C++/Python)."
-            },
-            {
-                "id": "b",
                 "text": "A video player."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "A brand of camera."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Operating system."
+            },
+            {
+                "id": "d",
+                "text": "Open-source Computer Vision library (C++/Python)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Industry standard library.",
         "explanation": "Provides hundreds of functions for real-time computer vision."
     },
@@ -534,18 +534,18 @@
             },
             {
                 "id": "b",
-                "text": "Fine-grained speckles (static)."
+                "text": "Vertical stripes."
             },
             {
                 "id": "c",
-                "text": "Vertical stripes."
+                "text": "Fine-grained speckles (static)."
             },
             {
                 "id": "d",
                 "text": "Missing color."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Film grain.",
         "explanation": "Random fluctuations in intensity distributed normally (bell curve)."
     },
@@ -555,22 +555,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Finding sub-images that match a template by sliding it over the whole image."
-            },
-            {
-                "id": "b",
                 "text": "Writing code templates."
             },
             {
+                "id": "b",
+                "text": "Color matching."
+            },
+            {
                 "id": "c",
-                "text": "Matching documents."
+                "text": "Finding sub-images that match a template by sliding it over the whole image."
             },
             {
                 "id": "d",
-                "text": "Color matching."
+                "text": "Matching documents."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Search by example.",
         "explanation": "Basic way to find specific icons or shapes in an image."
     },
@@ -580,11 +580,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Edge map (emphasizes sharp intensity changes)."
+                "text": "A black image."
             },
             {
                 "id": "b",
-                "text": "A black image."
+                "text": "Edge map (emphasizes sharp intensity changes)."
             },
             {
                 "id": "c",
@@ -595,7 +595,7 @@
                 "text": "Green tinted image."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Second derivative.",
         "explanation": "Laplacian is a 2nd order derivative operator used for edge detection."
     },
@@ -605,22 +605,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "1920 x 1080"
+                "text": "640 x 480"
             },
             {
                 "id": "b",
-                "text": "1280 x 720"
+                "text": "1920 x 1080"
             },
             {
                 "id": "c",
-                "text": "4096 x 2160"
+                "text": "1280 x 720"
             },
             {
                 "id": "d",
-                "text": "640 x 480"
+                "text": "4096 x 2160"
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "1080p.",
         "explanation": "Total ~2 million pixels."
     },
@@ -630,22 +630,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "NumPy arrays."
-            },
-            {
-                "id": "b",
                 "text": "TXT files."
             },
             {
+                "id": "b",
+                "text": "Binary strings."
+            },
+            {
                 "id": "c",
-                "text": "Python lists."
+                "text": "NumPy arrays."
             },
             {
                 "id": "d",
-                "text": "Binary strings."
+                "text": "Python lists."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Numerical processing.",
         "explanation": "Allows fast matrix operations on pixels."
     },
@@ -655,7 +655,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Opposite order of color channels; OpenCV uses BGR by default."
+                "text": "Black-Green-Red."
             },
             {
                 "id": "b",
@@ -667,10 +667,10 @@
             },
             {
                 "id": "d",
-                "text": "Black-Green-Red."
+                "text": "Opposite order of color channels; OpenCV uses BGR by default."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "OpenCV channel order.",
         "explanation": "Common pitfall for beginners to forget to convert BGR to RGB for matplotlib."
     },
@@ -680,22 +680,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Ratio of width to height (e.g., 16:9)."
-            },
-            {
-                "id": "b",
-                "text": "Total number of pixels."
-            },
-            {
-                "id": "c",
                 "text": "Speed of image loading."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Brightness level."
+            },
+            {
+                "id": "c",
+                "text": "Total number of pixels."
+            },
+            {
+                "id": "d",
+                "text": "Ratio of width to height (e.g., 16:9)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Shape ratio.",
         "explanation": "Must be maintained during resizing to avoid stretching."
     },
@@ -705,11 +705,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Average Blur (Mean Filter)."
+                "text": "Edge Detector."
             },
             {
                 "id": "b",
-                "text": "Edge Detector."
+                "text": "Identity."
             },
             {
                 "id": "c",
@@ -717,10 +717,10 @@
             },
             {
                 "id": "d",
-                "text": "Identity."
+                "text": "Average Blur (Mean Filter)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Smooth out.",
         "explanation": "Every pixel becomes the average of its neighbors."
     },
@@ -730,22 +730,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "A derivative filter to find gradients in x or y direction (edges)."
-            },
-            {
-                "id": "b",
                 "text": "A color filter."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "A resize method."
+            },
+            {
+                "id": "c",
+                "text": "A derivative filter to find gradients in x or y direction (edges)."
             },
             {
                 "id": "d",
                 "text": "Type of sensor."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Gradient filter.",
         "explanation": "Emphasizes regions of high spatial frequency that correspond to edges."
     }

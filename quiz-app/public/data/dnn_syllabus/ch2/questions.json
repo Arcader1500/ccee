@@ -5,22 +5,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "A flow of electricity."
+                "text": "A database."
             },
             {
                 "id": "b",
-                "text": "An open-source machine learning library developed by Google."
-            },
-            {
-                "id": "c",
                 "text": "A chat app."
             },
             {
+                "id": "c",
+                "text": "A flow of electricity."
+            },
+            {
                 "id": "d",
-                "text": "A database."
+                "text": "An open-source machine learning library developed by Google."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Google Brain.",
         "explanation": "TensorFlow is an end-to-end open source platform for machine learning."
     },
@@ -30,7 +30,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "A torch app."
+                "text": "A python script."
             },
             {
                 "id": "b",
@@ -38,7 +38,7 @@
             },
             {
                 "id": "c",
-                "text": "A python script."
+                "text": "A torch app."
             },
             {
                 "id": "d",
@@ -55,22 +55,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "A muscle."
-            },
-            {
-                "id": "b",
-                "text": "A multi-dimensional array."
-            },
-            {
-                "id": "c",
                 "text": "A number 10."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "A linear equation."
+            },
+            {
+                "id": "c",
+                "text": "A muscle."
+            },
+            {
+                "id": "d",
+                "text": "A multi-dimensional array."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "N-dimensional matrix.",
         "explanation": "Tensors are generalizations of vectors and matrices to potentially higher dimensions."
     },
@@ -88,11 +88,11 @@
             },
             {
                 "id": "c",
-                "text": "Hard to learn."
+                "text": "Slow."
             },
             {
                 "id": "d",
-                "text": "Slow."
+                "text": "Hard to learn."
             }
         ],
         "correctOptionId": "b",
@@ -105,22 +105,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "A Greek god."
-            },
-            {
-                "id": "b",
                 "text": "A high-level neural networks API, typically running on top of TensorFlow."
             },
             {
+                "id": "b",
+                "text": "An OS."
+            },
+            {
                 "id": "c",
-                "text": "A low-level language."
+                "text": "A Greek god."
             },
             {
                 "id": "d",
-                "text": "An OS."
+                "text": "A low-level language."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "High-level API.",
         "explanation": "Keras is designed to enable fast experimentation with deep neural networks."
     },
@@ -155,22 +155,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Rank 0"
+                "text": "Rank 3"
             },
             {
                 "id": "b",
-                "text": "Rank 1"
-            },
-            {
-                "id": "c",
                 "text": "Rank 2"
             },
             {
+                "id": "c",
+                "text": "Rank 1"
+            },
+            {
                 "id": "d",
-                "text": "Rank 3"
+                "text": "Rank 0"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "1D array.",
         "explanation": "A vector is a rank-1 tensor."
     },
@@ -180,22 +180,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Reverses a list."
-            },
-            {
-                "id": "b",
-                "text": "Computes gradients automatically."
-            },
-            {
-                "id": "c",
                 "text": "Undo last action."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Moves model to CPU."
+            },
+            {
+                "id": "c",
+                "text": "Reverses a list."
+            },
+            {
+                "id": "d",
+                "text": "Computes gradients automatically."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Autograd.",
         "explanation": "It computes the gradient of current tensor w.r.t. graph leaves."
     },
@@ -205,11 +205,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Running fast."
+                "text": "Operations are evaluated immediately as they are called from Python."
             },
             {
                 "id": "b",
-                "text": "Operations are evaluated immediately as they are called from Python."
+                "text": "Compiling first."
             },
             {
                 "id": "c",
@@ -217,10 +217,10 @@
             },
             {
                 "id": "d",
-                "text": "Compiling first."
+                "text": "Running fast."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Immediate.",
         "explanation": "Eager execution runs operations immediately, without building graphs: operations return concrete values instead of graph nodes."
     },
@@ -230,22 +230,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Numpy array"
-            },
-            {
-                "id": "b",
-                "text": "Torch Tensor"
-            },
-            {
-                "id": "c",
                 "text": "List"
             },
             {
-                "id": "d",
+                "id": "b",
+                "text": "Numpy array"
+            },
+            {
+                "id": "c",
                 "text": "Map"
+            },
+            {
+                "id": "d",
+                "text": "Torch Tensor"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Tensor.",
         "explanation": "`torch.Tensor` is the central data structure."
     },
@@ -255,22 +255,22 @@
         "options": [
             {
                 "id": "a",
-                "text": ".gpu()"
-            },
-            {
-                "id": "b",
                 "text": ".cuda() or .to('cuda')"
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": ".move()"
+            },
+            {
+                "id": "c",
+                "text": ".gpu()"
             },
             {
                 "id": "d",
                 "text": ".fast()"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "CUDA.",
         "explanation": "`.to('cuda')` or `.cuda()` moves the tensor to GPU memory."
     },
@@ -280,22 +280,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Automatic car."
-            },
-            {
-                "id": "b",
                 "text": "Automatic Differentiation engine."
             },
             {
+                "id": "b",
+                "text": "Automatic grading."
+            },
+            {
                 "id": "c",
-                "text": "Automatic plotting."
+                "text": "Automatic car."
             },
             {
                 "id": "d",
-                "text": "Automatic grading."
+                "text": "Automatic plotting."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Calculates gradients.",
         "explanation": "Autograd provides automatic differentiation for all operations on Tensors."
     },
@@ -309,18 +309,18 @@
             },
             {
                 "id": "b",
-                "text": "TensorFlow"
-            },
-            {
-                "id": "c",
                 "text": "Theano"
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Terraform"
+            },
+            {
+                "id": "d",
+                "text": "TensorFlow"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Standard alias.",
         "explanation": "`import tensorflow as tf` is the standard convention."
     },
@@ -330,22 +330,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Point"
+                "text": "Cube"
             },
             {
                 "id": "b",
-                "text": "Line"
-            },
-            {
-                "id": "c",
                 "text": "Matrix (Rows & Cols)"
             },
             {
+                "id": "c",
+                "text": "Point"
+            },
+            {
                 "id": "d",
-                "text": "Cube"
+                "text": "Line"
             }
         ],
-        "correctOptionId": "c",
+        "correctOptionId": "b",
         "hint": "Matrix.",
         "explanation": "Rank-2 tensor corresponds to a matrix."
     },
@@ -355,22 +355,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "A function."
-            },
-            {
-                "id": "b",
-                "text": "Base class for all neural network modules in PyTorch."
-            },
-            {
-                "id": "c",
                 "text": "A variable."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "An optimizer."
+            },
+            {
+                "id": "c",
+                "text": "A function."
+            },
+            {
+                "id": "d",
+                "text": "Base class for all neural network modules in PyTorch."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Base class.",
         "explanation": "Models in PyTorch are typically created by subclassing `nn.Module`."
     },
@@ -380,22 +380,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Changes values."
-            },
-            {
-                "id": "b",
-                "text": "Changes the dimensions/shape of the tensor without changing data."
-            },
-            {
-                "id": "c",
                 "text": "Deletes data."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Inverts matrix."
+            },
+            {
+                "id": "c",
+                "text": "Changes the dimensions/shape of the tensor without changing data."
+            },
+            {
+                "id": "d",
+                "text": "Changes values."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Different view.",
         "explanation": "It returns a new tensor with the same data but of a different shape."
     },
@@ -413,11 +413,11 @@
             },
             {
                 "id": "c",
-                "text": "Numpy"
+                "text": "Sklearn"
             },
             {
                 "id": "d",
-                "text": "Sklearn"
+                "text": "Numpy"
             }
         ],
         "correctOptionId": "b",
@@ -430,22 +430,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Converts tensor to numpy array."
-            },
-            {
-                "id": "b",
                 "text": "Imports numpy."
             },
             {
+                "id": "b",
+                "text": "Converts tensor to numpy array."
+            },
+            {
                 "id": "c",
-                "text": "Calculates math."
+                "text": "Error."
             },
             {
                 "id": "d",
-                "text": "Error."
+                "text": "Calculates math."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "To Numpy.",
         "explanation": "It converts a generic Tensor to a NumPy array (works on CPU tensors)."
     },
@@ -455,11 +455,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "PyTorch (native)"
+                "text": "TensorFlow / Keras"
             },
             {
                 "id": "b",
-                "text": "TensorFlow / Keras"
+                "text": "Java"
             },
             {
                 "id": "c",
@@ -467,10 +467,10 @@
             },
             {
                 "id": "d",
-                "text": "Java"
+                "text": "PyTorch (native)"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Scikit-learn style.",
         "explanation": "Keras (integrated in TF) uses the user-friendly `fit()` API."
     },
@@ -484,18 +484,18 @@
             },
             {
                 "id": "b",
-                "text": "A directed graph where nodes correspond to mathematical operations."
-            },
-            {
-                "id": "c",
                 "text": "A GPU."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "A dataset."
+            },
+            {
+                "id": "d",
+                "text": "A directed graph where nodes correspond to mathematical operations."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Flow of math.",
         "explanation": "It represents the flow of data and operations in a model."
     },
@@ -530,22 +530,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Optical library."
-            },
-            {
-                "id": "b",
                 "text": "Package implementing various optimization algorithms."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Optional tools."
+            },
+            {
+                "id": "c",
+                "text": "Optical library."
             },
             {
                 "id": "d",
                 "text": "Opinionated settings."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Optimizer.",
         "explanation": "It contains optimizers like SGD, Adam, etc."
     },
@@ -559,18 +559,18 @@
             },
             {
                 "id": "b",
-                "text": "Rows (first dimension)."
-            },
-            {
-                "id": "c",
                 "text": "Depth."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Time."
+            },
+            {
+                "id": "d",
+                "text": "Rows (first dimension)."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "First dim.",
         "explanation": "In most conventions (numpy/TF/Torch), axis 0 is the first dimension (rows in 2D)."
     },
@@ -588,11 +588,11 @@
             },
             {
                 "id": "c",
-                "text": "Only Java."
+                "text": "Only C."
             },
             {
                 "id": "d",
-                "text": "Only C."
+                "text": "Only Java."
             }
         ],
         "correctOptionId": "a",
@@ -605,11 +605,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Sends data over wifi."
+                "text": "Automatically expands dimensions of smaller tensors to match larger ones for element-wise operations."
             },
             {
                 "id": "b",
-                "text": "Automatically expands dimensions of smaller tensors to match larger ones for element-wise operations."
+                "text": "Compresses data."
             },
             {
                 "id": "c",
@@ -617,10 +617,10 @@
             },
             {
                 "id": "d",
-                "text": "Compresses data."
+                "text": "Sends data over wifi."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Match shapes.",
         "explanation": "Broadcasting allows math on tensors of different shapes."
     },
@@ -630,22 +630,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "pip install pytorch"
+                "text": "apt-get torch"
             },
             {
                 "id": "b",
-                "text": "pip install torch"
+                "text": "pip install pytorch"
             },
             {
                 "id": "c",
-                "text": "npm install torch"
+                "text": "pip install torch"
             },
             {
                 "id": "d",
-                "text": "apt-get torch"
+                "text": "npm install torch"
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Package name is 'torch'.",
         "explanation": "The python package name is often `torch`."
     },
@@ -659,18 +659,18 @@
             },
             {
                 "id": "b",
-                "text": "Visualization toolkit for TensorFlow."
+                "text": "A game."
             },
             {
                 "id": "c",
-                "text": "A keyboard."
+                "text": "Visualization toolkit for TensorFlow."
             },
             {
                 "id": "d",
-                "text": "A game."
+                "text": "A keyboard."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Visualizer.",
         "explanation": "TensorBoard provides visualization for ML experiments (loss curves, graphs)."
     },
@@ -684,15 +684,15 @@
             },
             {
                 "id": "b",
-                "text": "Only Neural Network X."
+                "text": "One Neural Net."
             },
             {
                 "id": "c",
-                "text": "Operations on NN."
+                "text": "Only Neural Network X."
             },
             {
                 "id": "d",
-                "text": "One Neural Net."
+                "text": "Operations on NN."
             }
         ],
         "correctOptionId": "a",
@@ -713,11 +713,11 @@
             },
             {
                 "id": "c",
-                "text": "It is constant."
+                "text": "It is output."
             },
             {
                 "id": "d",
-                "text": "It is output."
+                "text": "It is constant."
             }
         ],
         "correctOptionId": "b",
@@ -730,22 +730,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Supercomputers."
+                "text": "Web backends."
             },
             {
                 "id": "b",
-                "text": "Mobile and embedded devices."
+                "text": "Supercomputers."
             },
             {
                 "id": "c",
-                "text": "Heavy servers."
+                "text": "Mobile and embedded devices."
             },
             {
                 "id": "d",
-                "text": "Web backends."
+                "text": "Heavy servers."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Lite/Mobile.",
         "explanation": "TFLite is a set of tools to help developers run TensorFlow models on mobile, embedded, and IoT devices."
     }

@@ -5,7 +5,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Central Neural Network"
+                "text": "Control Neural Network"
             },
             {
                 "id": "b",
@@ -17,7 +17,7 @@
             },
             {
                 "id": "d",
-                "text": "Control Neural Network"
+                "text": "Central Neural Network"
             }
         ],
         "correctOptionId": "b",
@@ -30,7 +30,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Addition"
+                "text": "Division"
             },
             {
                 "id": "b",
@@ -38,11 +38,11 @@
             },
             {
                 "id": "c",
-                "text": "Division"
+                "text": "Sorting"
             },
             {
                 "id": "d",
-                "text": "Sorting"
+                "text": "Addition"
             }
         ],
         "correctOptionId": "b",
@@ -59,7 +59,7 @@
             },
             {
                 "id": "b",
-                "text": "Small matrix of weights that slides over input to extract features."
+                "text": "The bias."
             },
             {
                 "id": "c",
@@ -67,10 +67,10 @@
             },
             {
                 "id": "d",
-                "text": "The bias."
+                "text": "Small matrix of weights that slides over input to extract features."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Feature detector.",
         "explanation": "Kernels detect features like edges as they convolve across the image."
     },
@@ -84,18 +84,18 @@
             },
             {
                 "id": "b",
-                "text": "The number of pixels the filter moves/shifts at each step."
+                "text": "The number of layers."
             },
             {
                 "id": "c",
-                "text": "The size of filter."
+                "text": "The number of pixels the filter moves/shifts at each step."
             },
             {
                 "id": "d",
-                "text": "The number of layers."
+                "text": "The size of filter."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Step size.",
         "explanation": "Stride controls how the filter convolves around the input volume."
     },
@@ -113,11 +113,11 @@
             },
             {
                 "id": "c",
-                "text": "Removing pixels."
+                "text": "Compressing."
             },
             {
                 "id": "d",
-                "text": "Compressing."
+                "text": "Removing pixels."
             }
         ],
         "correctOptionId": "b",
@@ -130,11 +130,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Swimming pool."
+                "text": "Downsampling operation that takes the maximum value in a window."
             },
             {
                 "id": "b",
-                "text": "Downsampling operation that takes the maximum value in a window."
+                "text": "Adding values."
             },
             {
                 "id": "c",
@@ -142,10 +142,10 @@
             },
             {
                 "id": "d",
-                "text": "Adding values."
+                "text": "Swimming pool."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Maximum value.",
         "explanation": "Max pooling reduces spatial dimensions and provides translation invariance."
     },
@@ -159,18 +159,18 @@
             },
             {
                 "id": "b",
-                "text": "To reduce computational load and control overfitting (downsampling)."
+                "text": "To color the image."
             },
             {
                 "id": "c",
-                "text": "To add parameters."
+                "text": "To reduce computational load and control overfitting (downsampling)."
             },
             {
                 "id": "d",
-                "text": "To color the image."
+                "text": "To add parameters."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Shrink.",
         "explanation": "Pooling progressively reduces the spatial size of the representation."
     },
@@ -180,7 +180,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Crushing."
+                "text": "Averaging."
             },
             {
                 "id": "b",
@@ -188,11 +188,11 @@
             },
             {
                 "id": "c",
-                "text": "Deleting."
+                "text": "Crushing."
             },
             {
                 "id": "d",
-                "text": "Averaging."
+                "text": "Deleting."
             }
         ],
         "correctOptionId": "b",
@@ -205,11 +205,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "No, every pixel has its own weight."
+                "text": "Yes, the same filter weights are used across the entire image (Parameter Sharing)."
             },
             {
                 "id": "b",
-                "text": "Yes, the same filter weights are used across the entire image (Parameter Sharing)."
+                "text": "No, every pixel has its own weight."
             },
             {
                 "id": "c",
@@ -220,7 +220,7 @@
                 "text": "Randomly."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Sharing.",
         "explanation": "Parameter sharing significantly reduces the number of parameters compared to dense layers."
     },
@@ -230,7 +230,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "No padding."
+                "text": "Padding with 1s."
             },
             {
                 "id": "b",
@@ -238,14 +238,14 @@
             },
             {
                 "id": "c",
-                "text": "Padding with 1s."
+                "text": "Infinite padding."
             },
             {
                 "id": "d",
-                "text": "Infinite padding."
+                "text": "No padding."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Drops edges.",
         "explanation": "'Valid' padding means no padding is added; output dimension decreases."
     },
@@ -255,22 +255,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Transferring data."
+                "text": "Downloading model."
             },
             {
                 "id": "b",
-                "text": "Using a pre-trained model on a new, similar task."
-            },
-            {
-                "id": "c",
                 "text": "Learning to transfer."
             },
             {
+                "id": "c",
+                "text": "Using a pre-trained model on a new, similar task."
+            },
+            {
                 "id": "d",
-                "text": "Downloading model."
+                "text": "Transferring data."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Reuse knowledge.",
         "explanation": "It allows training deep networks with small datasets by starting with weights from a large dataset (like ImageNet)."
     },
@@ -280,11 +280,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "It's very shallow."
+                "text": "It uses Inception modules with parallel convolutions of different sizes (1x1, 3x3, 5x5)."
             },
             {
                 "id": "b",
-                "text": "It uses Inception modules with parallel convolutions of different sizes (1x1, 3x3, 5x5)."
+                "text": "It uses RNNs."
             },
             {
                 "id": "c",
@@ -292,10 +292,10 @@
             },
             {
                 "id": "d",
-                "text": "It uses RNNs."
+                "text": "It's very shallow."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "GoogLeNet.",
         "explanation": "Inception modules allow the model to learn features at multiple scales simultaneously."
     },
@@ -309,18 +309,18 @@
             },
             {
                 "id": "b",
-                "text": "Dimensionality reduction (reducing number of channels/depth) and adding non-linearity."
+                "text": "Blurring."
             },
             {
                 "id": "c",
-                "text": "Blurring."
+                "text": "Dimensionality reduction (reducing number of channels/depth) and adding non-linearity."
             },
             {
                 "id": "d",
                 "text": "Making image bigger."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Bottleneck.",
         "explanation": "It's often used to decrease the number of channels (feature maps) efficiently."
     },
@@ -330,22 +330,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Stock prediction."
-            },
-            {
-                "id": "b",
                 "text": "Image Classification."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Text summarization."
+            },
+            {
+                "id": "c",
+                "text": "Stock prediction."
             },
             {
                 "id": "d",
                 "text": "Database sorting."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Visual.",
         "explanation": "CNNs excel at capturing spatial hierarchies in images."
     },
@@ -355,22 +355,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Same thing."
+                "text": "Detection never classifies."
             },
             {
                 "id": "b",
-                "text": "Detection finds WHERE (bounding box) and WHAT objects are in image."
+                "text": "Same thing."
             },
             {
                 "id": "c",
-                "text": "Detection is faster."
+                "text": "Detection finds WHERE (bounding box) and WHAT objects are in image."
             },
             {
                 "id": "d",
-                "text": "Detection never classifies."
+                "text": "Detection is faster."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Localization.",
         "explanation": "Classification answers 'What is in the image?', Detection answers 'What and Where?'."
     },
@@ -380,22 +380,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Using large filters."
-            },
-            {
-                "id": "b",
-                "text": "Simplicity; using only 3x3 convolutions stacked on top of each other."
-            },
-            {
-                "id": "c",
                 "text": "Using Inception modules."
             },
             {
-                "id": "d",
+                "id": "b",
+                "text": "Using large filters."
+            },
+            {
+                "id": "c",
                 "text": "Using only 1 layer."
+            },
+            {
+                "id": "d",
+                "text": "Simplicity; using only 3x3 convolutions stacked on top of each other."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Small filters deep.",
         "explanation": "VGG showed that stacking small 3x3 filters deep is better than large filters."
     },
@@ -409,7 +409,7 @@
             },
             {
                 "id": "b",
-                "text": "2"
+                "text": "4"
             },
             {
                 "id": "c",
@@ -417,7 +417,7 @@
             },
             {
                 "id": "d",
-                "text": "4"
+                "text": "2"
             }
         ],
         "correctOptionId": "c",
@@ -430,22 +430,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Translating languages."
-            },
-            {
-                "id": "b",
                 "text": "Recognizing an object regardless of where it appears in the image."
             },
             {
+                "id": "b",
+                "text": "Rotating image."
+            },
+            {
                 "id": "c",
-                "text": "Fixed position."
+                "text": "Translating languages."
             },
             {
                 "id": "d",
-                "text": "Rotating image."
+                "text": "Fixed position."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Moving object.",
         "explanation": "Pooling helps CNNs recognize a cat whether it's in the top-left or bottom-right."
     },
@@ -455,7 +455,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "(W - F + 2P)/S + 1"
+                "text": "W + P"
             },
             {
                 "id": "b",
@@ -463,14 +463,14 @@
             },
             {
                 "id": "c",
-                "text": "W / S"
+                "text": "(W - F + 2P)/S + 1"
             },
             {
                 "id": "d",
-                "text": "W + P"
+                "text": "W / S"
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Standard formula.",
         "explanation": "This formula calculates the dimension of the output feature map."
     },
@@ -480,11 +480,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Training from scratch."
+                "text": "Freezing early layers and retraining later layers (or all) with a low learning rate."
             },
             {
                 "id": "b",
-                "text": "Freezing early layers and retraining later layers (or all) with a low learning rate."
+                "text": "Just predict."
             },
             {
                 "id": "c",
@@ -492,10 +492,10 @@
             },
             {
                 "id": "d",
-                "text": "Just predict."
+                "text": "Training from scratch."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Small adjustments.",
         "explanation": "It adapts the specialized features of the pre-trained model to the new task."
     },
@@ -505,7 +505,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "ReLU"
+                "text": "Linear"
             },
             {
                 "id": "b",
@@ -513,14 +513,14 @@
             },
             {
                 "id": "c",
-                "text": "Linear"
+                "text": "ReLU"
             },
             {
                 "id": "d",
                 "text": "Step"
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Standard.",
         "explanation": "ReLU is the default choice for hidden layers in CNNs."
     },
@@ -530,7 +530,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "A google map."
+                "text": "The output vector."
             },
             {
                 "id": "b",
@@ -538,14 +538,14 @@
             },
             {
                 "id": "c",
-                "text": "The output vector."
+                "text": "The output of a filter applied to the previous layer."
             },
             {
                 "id": "d",
-                "text": "The output of a filter applied to the previous layer."
+                "text": "A google map."
             }
         ],
-        "correctOptionId": "d",
+        "correctOptionId": "c",
         "hint": "Activation map.",
         "explanation": "It represents the presence of detected features across the spatial dimensions."
     },
@@ -555,11 +555,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Face recognition."
+                "text": "Handwritten digit recognition (MNIST)."
             },
             {
                 "id": "b",
-                "text": "Handwritten digit recognition (MNIST)."
+                "text": "Face recognition."
             },
             {
                 "id": "c",
@@ -570,7 +570,7 @@
                 "text": "Voice."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Yann LeCun.",
         "explanation": "It's one of the earliest successful CNNs."
     },
@@ -580,7 +580,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "9"
+                "text": "3"
             },
             {
                 "id": "b",
@@ -588,7 +588,7 @@
             },
             {
                 "id": "c",
-                "text": "3"
+                "text": "9"
             },
             {
                 "id": "d",
@@ -609,15 +609,15 @@
             },
             {
                 "id": "b",
-                "text": "Averaging worldwide."
-            },
-            {
-                "id": "c",
                 "text": "Max pooling."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Flattening."
+            },
+            {
+                "id": "d",
+                "text": "Averaging worldwide."
             }
         ],
         "correctOptionId": "a",
@@ -630,22 +630,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Being small."
-            },
-            {
-                "id": "b",
-                "text": "Winning ImageNet 2012 and popularizing Deep CNNs/GPUs."
-            },
-            {
-                "id": "c",
                 "text": "Using CPU."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Using Sigmoid."
+            },
+            {
+                "id": "c",
+                "text": "Winning ImageNet 2012 and popularizing Deep CNNs/GPUs."
+            },
+            {
+                "id": "d",
+                "text": "Being small."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Deep Learning boom.",
         "explanation": "AlexNet's victory marked the start of the deep learning revolution in computer vision."
     },
@@ -655,22 +655,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "No, only images."
-            },
-            {
-                "id": "b",
-                "text": "Yes, 1D Convolutions are used for sequence data."
-            },
-            {
-                "id": "c",
                 "text": "Only for audio."
             },
             {
-                "id": "d",
+                "id": "b",
+                "text": "No, only images."
+            },
+            {
+                "id": "c",
                 "text": "Never."
+            },
+            {
+                "id": "d",
+                "text": "Yes, 1D Convolutions are used for sequence data."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Conv1D.",
         "explanation": "1D CNNs can be very effective for text classification or time-series."
     },
@@ -680,7 +680,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "3"
+                "text": "13"
             },
             {
                 "id": "b",
@@ -688,11 +688,11 @@
             },
             {
                 "id": "c",
-                "text": "30"
+                "text": "3"
             },
             {
                 "id": "d",
-                "text": "13"
+                "text": "30"
             }
         ],
         "correctOptionId": "b",
@@ -705,22 +705,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Taking the average value in the window."
+                "text": "Taking sum."
             },
             {
                 "id": "b",
-                "text": "Taking median."
+                "text": "Taking the average value in the window."
             },
             {
                 "id": "c",
-                "text": "Taking sum."
+                "text": "Taking median."
             },
             {
                 "id": "d",
                 "text": "Taking min."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Smooth.",
         "explanation": "It averages values, smoothing out the features."
     },
@@ -730,22 +730,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Simpler math."
-            },
-            {
-                "id": "b",
-                "text": "Stacking them gives same receptive field as large filters but with fewer parameters and more non-linearity."
-            },
-            {
-                "id": "c",
                 "text": "They look cute."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "No reason."
+            },
+            {
+                "id": "c",
+                "text": "Simpler math."
+            },
+            {
+                "id": "d",
+                "text": "Stacking them gives same receptive field as large filters but with fewer parameters and more non-linearity."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "d",
         "hint": "Efficiency.",
         "explanation": "Two 3x3 layers have receptive field of 5x5 but fewer parameters than one 5x5."
     }

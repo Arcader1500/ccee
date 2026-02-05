@@ -5,7 +5,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Dense vector representations of words where similar words have similar vectors."
+                "text": "One-hot encoding."
             },
             {
                 "id": "b",
@@ -17,10 +17,10 @@
             },
             {
                 "id": "d",
-                "text": "One-hot encoding."
+                "text": "Dense vector representations of words where similar words have similar vectors."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Meanings in vector space.",
         "explanation": "They capture semantic relationships, unlike sparse one-hot vectors."
     },
@@ -30,11 +30,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "A sparse vector with 1 at the word's index and 0s elsewhere."
+                "text": "A zip file."
             },
             {
                 "id": "b",
-                "text": "A temperature setting."
+                "text": "A sparse vector with 1 at the word's index and 0s elsewhere."
             },
             {
                 "id": "c",
@@ -42,10 +42,10 @@
             },
             {
                 "id": "d",
-                "text": "A zip file."
+                "text": "A temperature setting."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Identity vectors.",
         "explanation": "Inefficient for large vocabularies and lacks semantic info."
     },
@@ -55,7 +55,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "A framework to learn word embeddings from large corpora using shallow neural networks."
+                "text": "A type of dictionary."
             },
             {
                 "id": "b",
@@ -63,14 +63,14 @@
             },
             {
                 "id": "c",
-                "text": "A type of dictionary."
+                "text": "A framework to learn word embeddings from large corpora using shallow neural networks."
             },
             {
                 "id": "d",
                 "text": "Speech recognition tool."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Mikolov et al. (2013).",
         "explanation": "Introduced Skip-gram and CBOW models."
     },
@@ -80,22 +80,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Predicting context words given a target word."
+                "text": "Skipping every second word."
             },
             {
                 "id": "b",
-                "text": "Predicting target word given context words."
+                "text": "Predicting context words given a target word."
             },
             {
                 "id": "c",
-                "text": "Skipping every second word."
+                "text": "Predicting target word given context words."
             },
             {
                 "id": "d",
                 "text": "Deleting grammar."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "One to many.",
         "explanation": "Good with small datasets and rare words."
     },
@@ -105,7 +105,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Predicting the middle (target) word from surrounding context words."
+                "text": "Counting words."
             },
             {
                 "id": "b",
@@ -113,14 +113,14 @@
             },
             {
                 "id": "c",
-                "text": "Counting words."
+                "text": "Deleting context."
             },
             {
                 "id": "d",
-                "text": "Deleting context."
+                "text": "Predicting the middle (target) word from surrounding context words."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Many to one.",
         "explanation": "Faster than skip-gram and handles frequent words better."
     },
@@ -130,7 +130,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "An embedding model based on global word-word co-occurrence statistics."
+                "text": "A Google product."
             },
             {
                 "id": "b",
@@ -138,14 +138,14 @@
             },
             {
                 "id": "c",
-                "text": "A Google product."
+                "text": "GPS for text."
             },
             {
                 "id": "d",
-                "text": "GPS for text."
+                "text": "An embedding model based on global word-word co-occurrence statistics."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Stanford Research.",
         "explanation": "Combines global matrix factorization and local context windows."
     },
@@ -155,22 +155,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Vanishing/Exploding gradients."
+                "text": "No memory."
             },
             {
                 "id": "b",
-                "text": "Too many layers."
-            },
-            {
-                "id": "c",
                 "text": "Require only discrete data."
             },
             {
+                "id": "c",
+                "text": "Vanishing/Exploding gradients."
+            },
+            {
                 "id": "d",
-                "text": "No memory."
+                "text": "Too many layers."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Long sequence issue.",
         "explanation": "Makes it hard for RNNs to learn long-range dependencies."
     },
@@ -184,15 +184,15 @@
             },
             {
                 "id": "b",
-                "text": "Increasing clock speed."
+                "text": "Using only zeros."
             },
             {
                 "id": "c",
-                "text": "Having infinite memory."
+                "text": "Increasing clock speed."
             },
             {
                 "id": "d",
-                "text": "Using only zeros."
+                "text": "Having infinite memory."
             }
         ],
         "correctOptionId": "a",
@@ -205,22 +205,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "A simplified version of LSTM with fewer gates."
-            },
-            {
-                "id": "b",
-                "text": "Google Robot Unit."
-            },
-            {
-                "id": "c",
                 "text": "Graphic Rendering Unit."
             },
             {
-                "id": "d",
+                "id": "b",
+                "text": "A simplified version of LSTM with fewer gates."
+            },
+            {
+                "id": "c",
                 "text": "Type of database."
+            },
+            {
+                "id": "d",
+                "text": "Google Robot Unit."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "2 gates instead of 3.",
         "explanation": "Combines forget and input gates into a single 'update gate'."
     },
@@ -234,15 +234,15 @@
             },
             {
                 "id": "b",
-                "text": "Sorting sequences."
+                "text": "Sentence splitter."
             },
             {
                 "id": "c",
-                "text": "Binary counter."
+                "text": "Sorting sequences."
             },
             {
                 "id": "d",
-                "text": "Sentence splitter."
+                "text": "Binary counter."
             }
         ],
         "correctOptionId": "a",
@@ -255,11 +255,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Allows the model to focus on specific parts of the input sequence when generating each output word."
+                "text": "User manual."
             },
             {
                 "id": "b",
-                "text": "Stopping the model when done."
+                "text": "Allows the model to focus on specific parts of the input sequence when generating each output word."
             },
             {
                 "id": "c",
@@ -267,10 +267,10 @@
             },
             {
                 "id": "d",
-                "text": "User manual."
+                "text": "Stopping the model when done."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Dynamic context.",
         "explanation": "Solves the bottleneck problem of the single fixed-length context vector in Seq2Seq."
     },
@@ -284,7 +284,7 @@
             },
             {
                 "id": "b",
-                "text": "It uses more recursion."
+                "text": "It only works for images."
             },
             {
                 "id": "c",
@@ -292,7 +292,7 @@
             },
             {
                 "id": "d",
-                "text": "It only works for images."
+                "text": "It uses more recursion."
             }
         ],
         "correctOptionId": "a",
@@ -305,11 +305,11 @@
         "options": [
             {
                 "id": "a",
-                "text": "Paying attention to oneself."
+                "text": "Relating different positions of a single sequence to compute a representation of the sequence."
             },
             {
                 "id": "b",
-                "text": "Relating different positions of a single sequence to compute a representation of the sequence."
+                "text": "Paying attention to oneself."
             },
             {
                 "id": "c",
@@ -320,7 +320,7 @@
                 "text": "A recursive loop."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "hint": "Intra-sequence links.",
         "explanation": "Allows the model to understand 'it' in a sentence refers to 'animal' mentioned earlier in the same sentence."
     },
@@ -355,22 +355,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Masked Language Modeling (MLM) and Next Sentence Prediction (NSP)."
-            },
-            {
-                "id": "b",
                 "text": "Image tagging."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Spam detection."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "Sorting vocab."
+            },
+            {
+                "id": "d",
+                "text": "Masked Language Modeling (MLM) and Next Sentence Prediction (NSP)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Self-supervised tasks.",
         "explanation": "MLM hides words and predicts them; NSP predicts if two sentences follow each other."
     },
@@ -384,18 +384,18 @@
             },
             {
                 "id": "b",
-                "text": "Taking a pre-trained model (like BERT) and training it further on a specific task (labeling data)."
+                "text": "Deleting weights."
             },
             {
                 "id": "c",
-                "text": "Deleting weights."
+                "text": "Taking a pre-trained model (like BERT) and training it further on a specific task (labeling data)."
             },
             {
                 "id": "d",
                 "text": "Fast inference."
             }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "c",
         "hint": "Transfer learning.",
         "explanation": "Allows high performance even with small task-specific datasets."
     },
@@ -409,15 +409,15 @@
             },
             {
                 "id": "b",
-                "text": "To make models run soft."
-            },
-            {
-                "id": "c",
                 "text": "To compress data."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "To hide data."
+            },
+            {
+                "id": "d",
+                "text": "To make models run soft."
             }
         ],
         "correctOptionId": "a",
@@ -430,7 +430,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Picking the most likely word at each step."
+                "text": "Skipping words."
             },
             {
                 "id": "b",
@@ -442,10 +442,10 @@
             },
             {
                 "id": "d",
-                "text": "Skipping words."
+                "text": "Picking the most likely word at each step."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Simplest generation.",
         "explanation": "Fast but can lead to sub-optimal sentences (local trapping)."
     },
@@ -455,7 +455,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Keeping 'k' best hypotheses at each step instead of just one."
+                "text": "A physics search."
             },
             {
                 "id": "b",
@@ -467,10 +467,10 @@
             },
             {
                 "id": "d",
-                "text": "A physics search."
+                "text": "Keeping 'k' best hypotheses at each step instead of just one."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Bounded expansion.",
         "explanation": "Standard for high-quality machine translation."
     },
@@ -480,7 +480,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Transformer"
+                "text": "Word2Vec"
             },
             {
                 "id": "b",
@@ -488,14 +488,14 @@
             },
             {
                 "id": "c",
-                "text": "LSTM"
+                "text": "Transformer"
             },
             {
                 "id": "d",
-                "text": "Word2Vec"
+                "text": "LSTM"
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Vaswani et al. (2017).",
         "explanation": "Seminal paper that started the modern LLM era."
     },
@@ -509,11 +509,11 @@
             },
             {
                 "id": "b",
-                "text": "Multiple people reading."
+                "text": "Splitting the text into heads."
             },
             {
                 "id": "c",
-                "text": "Splitting the text into heads."
+                "text": "Multiple people reading."
             },
             {
                 "id": "d",
@@ -530,22 +530,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Information added to embeddings to tell the model the global position of a word (since there is no recurrence)."
-            },
-            {
-                "id": "b",
                 "text": "GPS for words."
             },
             {
-                "id": "c",
+                "id": "b",
                 "text": "Encoding by city."
             },
             {
-                "id": "d",
+                "id": "c",
                 "text": "A type of printer."
+            },
+            {
+                "id": "d",
+                "text": "Information added to embeddings to tell the model the global position of a word (since there is no recurrence)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Sequence order info.",
         "explanation": "Without this, the Transformer would treat the sentence as a 'bag of words'."
     },
@@ -555,22 +555,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "GPT (Generative Pre-trained Transformer)."
+                "text": "LSTM."
             },
             {
                 "id": "b",
-                "text": "BERT."
-            },
-            {
-                "id": "c",
                 "text": "CNN."
             },
             {
+                "id": "c",
+                "text": "BERT."
+            },
+            {
                 "id": "d",
-                "text": "LSTM."
+                "text": "GPT (Generative Pre-trained Transformer)."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Causal attention.",
         "explanation": "GPT models are designed for auto-regressive text generation."
     },
@@ -580,22 +580,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Evaluating the quality of machine-translated text."
-            },
-            {
-                "id": "b",
-                "text": "Finding blue colors."
-            },
-            {
-                "id": "c",
                 "text": "Counting words."
             },
             {
-                "id": "d",
+                "id": "b",
                 "text": "Measuring model speed."
+            },
+            {
+                "id": "c",
+                "text": "Finding blue colors."
+            },
+            {
+                "id": "d",
+                "text": "Evaluating the quality of machine-translated text."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "d",
         "hint": "Translation metric.",
         "explanation": "Compares machine output to human reference translations using N-gram overlap."
     },
@@ -605,22 +605,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Vector arithmetic in word embeddings."
-            },
-            {
-                "id": "b",
                 "text": "Math error."
             },
             {
+                "id": "b",
+                "text": "Spelling."
+            },
+            {
                 "id": "c",
-                "text": "Logic programming."
+                "text": "Vector arithmetic in word embeddings."
             },
             {
                 "id": "d",
-                "text": "Spelling."
+                "text": "Logic programming."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Semantic algebra.",
         "explanation": "Shows how embeddings capture logical relationships between concepts."
     },
@@ -638,11 +638,11 @@
             },
             {
                 "id": "c",
-                "text": "Using a random vector."
+                "text": "Stopping training."
             },
             {
                 "id": "d",
-                "text": "Stopping training."
+                "text": "Using a random vector."
             }
         ],
         "correctOptionId": "a",
@@ -663,11 +663,11 @@
             },
             {
                 "id": "c",
-                "text": "Hiding the input."
+                "text": "Deleting stop words."
             },
             {
                 "id": "d",
-                "text": "Deleting stop words."
+                "text": "Hiding the input."
             }
         ],
         "correctOptionId": "a",
@@ -680,7 +680,7 @@
         "options": [
             {
                 "id": "a",
-                "text": "Parallelization (all words processed at once)."
+                "text": "Use less power."
             },
             {
                 "id": "b",
@@ -688,14 +688,14 @@
             },
             {
                 "id": "c",
-                "text": "Better UIs."
+                "text": "Parallelization (all words processed at once)."
             },
             {
                 "id": "d",
-                "text": "Use less power."
+                "text": "Better UIs."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Computational advantage.",
         "explanation": "RNNs require sequential processing (word by word), which is slow on GPUs."
     },
@@ -705,22 +705,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Randomly setting some hidden unit activations to zero to prevent overfitting."
-            },
-            {
-                "id": "b",
                 "text": "Stopping the program."
             },
             {
+                "id": "b",
+                "text": "Missing class."
+            },
+            {
                 "id": "c",
-                "text": "Dropping the data."
+                "text": "Randomly setting some hidden unit activations to zero to prevent overfitting."
             },
             {
                 "id": "d",
-                "text": "Missing class."
+                "text": "Dropping the data."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "c",
         "hint": "Regularization.",
         "explanation": "Forces the network to be redundant and robust."
     },
@@ -730,22 +730,22 @@
         "options": [
             {
                 "id": "a",
-                "text": "Vectors produced from input used to compute the attention weighted sum."
+                "text": "Deleted data."
             },
             {
                 "id": "b",
-                "text": "Database terms."
+                "text": "Vectors produced from input used to compute the attention weighted sum."
             },
             {
                 "id": "c",
-                "text": "Passwords."
+                "text": "Database terms."
             },
             {
                 "id": "d",
-                "text": "Deleted data."
+                "text": "Passwords."
             }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "hint": "Attention components.",
         "explanation": "Analogy to a retrieval system: Query (what I want) matches Key (what is there) to get Value (the content)."
     }
