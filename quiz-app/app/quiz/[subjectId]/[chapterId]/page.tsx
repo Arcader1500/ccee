@@ -8,7 +8,6 @@ import { AlertCircle, CheckCircle, Clock, HelpCircle, Save, XCircle, ArrowLeft, 
 import Link from "next/link";
 import { useRouter, useParams } from "next/navigation";
 import { useEffect, useState } from "react";
-import confetti from 'canvas-confetti';
 import { playCorrectSound, playWrongSound } from "@/lib/audio";
 import { saveQuizScore } from "../../actions";
 
@@ -122,10 +121,13 @@ export default function QuizPage() {
     const finishGame = () => {
         setGameFinished(true);
         if (score > 10) {
-            confetti({
-                particleCount: isMobile ? 50 : 150,
-                spread: isMobile ? 60 : 100,
-                disableForReducedMotion: true
+            import('canvas-confetti').then((module) => {
+                const confetti = module.default;
+                confetti({
+                    particleCount: isMobile ? 50 : 150,
+                    spread: isMobile ? 60 : 100,
+                    disableForReducedMotion: true
+                });
             });
         }
     };
